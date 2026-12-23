@@ -1,3 +1,4 @@
+import { serviceFee } from './_service.js';
 import { honest } from './_fees.js';
 
 export async function lite(path, body, tries = 3) {
@@ -67,7 +68,8 @@ export function merge(rates, statics, { nights = 1, rooms = 1 } = {}) {
   for (const h of [...(statics || []), ...(rates.hotels || [])]) info.set(h.id, { ...info.get(h.id), ...h });
   return (rates.data || []).map(d => {
     const h = info.get(d.hotelId); if (!h?.name) return null;
-    const offers = honest(d.hotelId, (d.roomTypes || []).map(offer).filter(Boolean), nights, rooms).sort((a, b) => a.total - b.total).filter(unique()).slice(0, 6);
+    const offers = honest(d.hotelId, (d.roomTypes || []).map(offer).filter(Boolean), nights, rooms).sort((a, b) => a.total - b.total).filter(unique()).slice(0, 6)
+      .map(o => { const service = serviceFee(o.total); return { ...o, service, total: +(o.total + service).toFixed(2) }; }); // our fee is mandatory, so it belongs in the total
     if (!offers.length) return null;
     return { id: d.hotelId, name: h.name, addr: h.address || '', photo: h.main_photo || h.thumbnail || '',
       stars: Number(h.stars ?? h.starRating) || 0, rating: Number(h.rating) || 0, reviews: Number(h.reviewCount) || 0, offers };

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import './src/places.js';
 import { parse, esc, strip, inline } from './src/content.mjs';
+import { TIERS, serviceFee } from './api/_service.js';
 const env = process.env, preview = process.argv.includes('--preview');
 const cf = process.argv.includes('--cloudflare'); // Cloudflare: worker.js supplies config.js and the test-key rules
 const out = preview ? 'preview' : 'dist', demo = preview || (!cf && !env.LITEAPI_KEY);
@@ -34,7 +35,7 @@ const faqLd = list => ({ '@type': 'FAQPage', mainEntity: list.map(([q, a]) => ({
 const card = p => `<a href="/blog/${p.slug}"><b>${esc(p.title)}</b><span>${esc(p.desc)}</span></a>`;
 const pick = ['hotel-prices-2027', 'hotel-resort-fees-explained', 'where-to-stay-in-las-vegas', 'renting-a-car-under-25', 'rental-car-insurance-explained', 'how-much-does-it-cost-to-rent-a-car'].map(s => posts.find(p => p.slug === s));
 const guides = preview ? '' : `<section class="band bl"><h2>Travel guides</h2><div class="posts">${pick.map(card).join('')}</div><a class="more" href="/blog">See all ${posts.length} guides</a></section>`;
-write('/', home, { title: preview ? 'FareSeekr travel search' : 'FareSeekr: compare US hotels and rental cars', desc: 'Compare hotels and rental cars across the US. Hotel prices cover the full stay, with every tax and fee the supplier lists.', h1: 'Find a hotel or rental car, anywhere in the US', sub: 'Hotel prices cover the full stay, with every tax and fee the supplier lists.', tab: 'hotels', city: '', guides, faqh: 'Hotel and car rental questions', faq: faq('home') }, { ld: [org, faqLd(FAQ.home), { '@type': 'WebSite', url: site + '/', name: 'FareSeekr', publisher: { '@id': org['@id'] } }] });
+write('/', home, { title: preview ? 'FareSeekr travel search' : 'FareSeekr: compare US hotels and rental cars', desc: 'Compare hotels and rental cars across the US. Hotel prices cover the full stay, including our service fee and the taxes and fees the supplier lists.', h1: 'Find a hotel or rental car, anywhere in the US', sub: 'Hotel prices cover the full stay, including our service fee and the taxes and fees the supplier lists.', tab: 'hotels', city: '', guides, faqh: 'Hotel and car rental questions', faq: faq('home') }, { ld: [org, faqLd(FAQ.home), { '@type': 'WebSite', url: site + '/', name: 'FareSeekr', publisher: { '@id': org['@id'] } }] });
 if (!preview) {
   for (const [n, st, , lp] of PLACES) if (lp) {
     const c = `${n}, ${st}`, about = type => { const l = posts.filter(p => p.city === n && p.type === type); return l.length ? `<section class="band bl"><h2>Plan your ${n} trip</h2><div class="posts">${[...l, ...posts.filter(p => p.type === type && !p.city).slice(0, 3 - l.length)].map(card).join('')}</div></section>` : ''; };
@@ -44,6 +45,9 @@ if (!preview) {
   const pages = parse('content/pages.txt', { phone, tel }), rv = pages.find(p => p.slug === 'reservations');
   const items = list => list.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${esc(q)}</summary><p>${inline(a)}</p></details>`).join('');
   write('/reservations', page, { title: esc(rv.title), desc: esc(rv.desc), body: fill(read('reservations.html'), { info: rv.html.replace(/<h2>/g, '</div><div><h2>').replace('</div>', '') + '</div>', faq: items(rv.faq) }) }, { ld: [org, faqLd(rv.faq), crumbs([['Home', '/'], ['Reservations', '/reservations']])] });
+  const lo = i => i ? TIERS[i - 1][0] : 0, money = n => '$' + n.toLocaleString('en-US');
+  const feeTable = '<div class="scroll"><table><tr><th>Hotel total before our fee</th><th>Our fee per booking</th></tr>' + TIERS.map(([u, f], i) => `<tr><td>${i ? `${money(lo(i))} to ${money(u - 1)}.99` : `Under ${money(u)}`}</td><td>${money(f)}</td></tr>`).join('') + `<tr><td>${money(TIERS.at(-1)[0])} or more</td><td>${money(serviceFee(1e9))}</td></tr></table></div>`;
+  for (const p of pages) p.html = p.html.replace('<p>[fee table]</p>', feeTable);
   for (const p of pages.filter(p => p !== rv)) write('/' + p.slug, page, { title: esc(p.title) + (/FareSeekr/.test(p.title) ? '' : ' | FareSeekr'), desc: esc(p.desc), body: `<div class="band post"><article><p class="crumb"><a href="/">Home</a></p><h1>${esc(p.title)}</h1>${p.html}${p.faqHtml}</article></div>` }, { ld: [org] });
   for (const p of posts) {
     const hotel = p.type === 'H', kind = hotel ? 'hotels' : 'car-rentals', pl = PLACES.find(x => x[0] === p.city), where = pl ? `${pl[0]}, ${pl[1]}` : '';

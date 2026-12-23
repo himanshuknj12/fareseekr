@@ -9,7 +9,7 @@ FareSeekr is an independent travel booking assistance platform. We do not provid
 ## Our role
 FareSeekr acts solely as an intermediary. All bookings are fulfilled by independent third-party providers. We do not own, operate or control any hotels, rental cars, travel services or inventory.
 ## How we earn money
-We may earn a commission from a supplier when you book, and we may charge a service or assistance fee. We tell you about any fee before you pay. See our [refund policy](/refund-returns-policy).
+We charge a [service fee](/service-fees) on each hotel booking. It is included in every hotel total on this site. We may also earn a commission from a supplier when you book. For rental cars, we tell you about any fee before you pay. See our [refund policy](/refund-returns-policy).
 ## Who runs FareSeekr
 FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited. Its registered address is in our [terms and conditions](/terms-conditions).
 ## Who we are not
@@ -34,9 +34,9 @@ D: Answers about booking with FareSeekr: prices, service fees, phone bookings, c
 Q: Is FareSeekr a hotel or car rental company?
 A: No. We are an independent travel booking assistance platform. Third-party providers fulfil every booking.
 Q: Can I book a hotel by phone?
-A: Yes. Call {{phone}}. Ask the agent for the full total, any service fee and the cancellation terms before you pay.
+A: Yes. Call {{phone}}. The agent confirms the full total, our service fee and the cancellation terms before you pay.
 Q: Do you charge a fee?
-A: We may charge a service or assistance fee. It is disclosed before you confirm, and it is non-refundable once the booking is confirmed.
+A: Yes. Hotel bookings carry a [service fee](/service-fees) of $35 to $350, depending on the price. It is included in the hotel totals on this site and is non-refundable once the booking is confirmed. For rental cars, we tell you any fee before you pay.
 Q: Can prices change?
 A: Yes. Providers set prices and availability, and both can change until a booking is confirmed.
 Q: How do I cancel?
@@ -61,7 +61,7 @@ Refunds may be considered only if:
 - The booking is not classified as a "no-show"
 - The provider approves the refund or provides applicable waivers
 ## 4. Service fees
-- Service or assistance fees charged by FareSeekr for booking support are non-refundable once the booking is confirmed.
+- Our [service fee](/service-fees) is non-refundable once the booking is confirmed, even if the hotel allows free cancellation.
 - Additional post-booking service fees may apply for handling cancellations or refund requests, where permitted.
 ## 5. Refund processing
 - Refunds are processed by the respective third-party provider as per their policies.
@@ -109,7 +109,7 @@ Providing accurate information is your responsibility to ensure successful booki
 ## 4. Pricing and payments
 - Prices, availability, and additional charges are determined by third-party providers and may vary
 - Payments may be made either directly to the provider or facilitated through FareSeekr as a service
-- FareSeekr may charge a service or assistance fee, which will be disclosed before confirmation
+- FareSeekr charges a [service fee](/service-fees) on each hotel booking. It is included in the hotel totals shown on this website. Any fee for a rental car booking is disclosed before confirmation
 ## 5. Cancellations and refunds
 - Cancellation and refund policies are governed by the respective third-party provider
 - Some bookings may be non-refundable or subject to charges
@@ -201,9 +201,9 @@ The number on this website reaches FareSeekr. It is not the reservations desk or
 ## Names and trademarks
 Hotel, brand and company names and photos belong to their owners. We show them only to identify the property or service you are comparing. Their use does not mean the owner endorses FareSeekr.
 ## Prices and availability
-Suppliers set prices and availability. Both can change at any time until your booking is confirmed. Hotel totals include the taxes and mandatory fees that the supplier lists. Some local taxes or charges may be payable at the property, and we label them when the supplier tells us. Check the final total before you pay.
+Suppliers set prices and availability. Both can change at any time until your booking is confirmed. Hotel totals include our service fee and the taxes and mandatory fees that the supplier lists. Some local taxes or charges may be payable at the property, and we label them when the supplier tells us. Check the final total before you pay.
 ## How we earn money
-We may earn a commission from a supplier when you book. We may also charge a service or assistance fee, which we disclose before you pay. See the [refund policy](/refund-returns-policy).
+We charge a [service fee](/service-fees) on each hotel booking, and it is included in every hotel total on this site. We may also earn a commission from a supplier. See the [refund policy](/refund-returns-policy).
 ## Changes, cancellations and refunds
 The supplier's rules decide whether a booking can be changed, canceled or refunded. We can send your request and follow it up, but we cannot guarantee the result.
 ## Travel guides
@@ -241,3 +241,20 @@ Q: What if my rental car breaks down?
 A: Get to a safe place first. Call 911 if anyone is hurt or in danger. Then call the roadside number on your rental agreement, because the rental company arranges help or a replacement.
 Q: Can I correct a name on my booking?
 A: Often, but the supplier decides. Tell us as early as you can. The name should match the ID you will show at check-in or at the rental counter.
+
+@@service-fees
+T: Service fees
+D: What FareSeekr charges for a hotel booking, from $35 to $350. The fee is included in every hotel total we show.
+FareSeekr charges a fee for each hotel booking we make for you. It is already included in every hotel total on this website, so nothing is added later.
+[fee table]
+## How it works
+- The fee is per booking, not per night or per room.
+- It depends on the hotel total for the whole stay, including the taxes and hotel fees the supplier lists.
+- It pays for comparing options, making the booking and helping you with it by phone or email.
+- You can always book directly with the hotel instead, where our fee does not apply.
+## Example
+A stay costs $300 at the hotel. Our fee is $75, so the total you see on this website is $375.
+## Refunds
+Our fee is non-refundable once the booking is confirmed, even if the hotel offers free cancellation. See the [refund policy](/refund-returns-policy).
+## Changes and rental cars
+We may charge for changing or canceling a booking, and for rental car bookings. We tell you the exact amount and ask for your agreement first.
