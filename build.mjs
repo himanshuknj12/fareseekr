@@ -10,17 +10,17 @@ const site = (env.SITE_URL || 'https://fareseekr.com').replace(/\/$/, ''), phone
 const cfg = { demo, test, phone, wl: env.WHITELABEL_URL || '', car: env.CAR_PARTNER_URL || '', gtag: env.GTAG_ID || '', callConv: env.CALL_CONVERSION || '', bookConv: env.BOOK_CONVERSION || '' };
 const POSTED = '2026-12-23';
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
-for (const f of ['app.css', 'app.js', 'places.js', 'track.js', 'reservations.js', 'cities.json']) fs.copyFileSync('src/' + f, `${out}/${f}`);
+for (const f of ['app.css', 'app.js', 'places.js', 'track.js', 'reservations.js', 'cities.json', 'favicon.ico', 'favicon.svg', 'icon-192.png', 'apple-touch-icon.png']) fs.copyFileSync('src/' + f, `${out}/${f}`);
 if (!cf) fs.writeFileSync(out + '/config.js', 'window.CFG=' + JSON.stringify(cfg) + ';\n');
 const read = f => fs.readFileSync('src/' + f, 'utf8'), home = read('index.html'), page = read('page.html'), footer = read('footer.html');
 const slug = s => s.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const PLACES = globalThis.PLACES, LP = new Set(PLACES.filter(p => p[3]).map(p => p[0])), urls = [];
-const org = { '@type': 'TravelAgency', '@id': site + '/#org', name: 'FareSeekr', url: site + '/', telephone: phone, email: 'support@fareseekr.com', legalName: 'ThirstyCamel Tours and Travel Private Limited' };
+const org = { '@type': 'TravelAgency', '@id': site + '/#org', name: 'FareSeekr', url: site + '/', telephone: phone, email: 'support@fareseekr.com', logo: site + '/icon-192.png', legalName: 'ThirstyCamel Tours and Travel Private Limited' };
 const crumbs = list => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site + path })) });
 const fill = (t, v) => { for (const k in v) t = t.replaceAll(`{{${k}}}`, () => v[k]); return t; };
 function write(path, tpl, v, { index = true, ld = [], type = 'website', date } = {}) {
   const url = site + path, show = index && !demo;
-  const head = (show ? '' : '<meta name="robots" content="noindex,follow">') + (preview ? '' : `<link rel="canonical" href="${url}">`)
+  const head = (show ? '' : '<meta name="robots" content="noindex,follow">') + (preview ? '' : `<link rel="canonical" href="${url}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#1555b8">`)
     + (path === '/' && !preview ? `<meta name="google-site-verification" content="${env.GOOGLE_VERIFY || '-7gZ7ANXYvwodRcPfO9kIyJafWGTgnMEoM7jxvi5dzE'}">` : '')
     + `<meta property="og:type" content="${type}"><meta property="og:site_name" content="FareSeekr"><meta property="og:title" content="${v.title}"><meta property="og:description" content="${v.desc}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary">`
     + (ld.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>` : '');
@@ -60,7 +60,7 @@ if (!preview) {
   }
   const group = (id, h, f) => `<section class="band bl" id="${id}"><h2>${h}</h2><div class="posts">${posts.filter(f).map(card).join('')}</div></section>`;
   write('/blog', page, { title: 'Hotel and car rental guides | FareSeekr blog', desc: `${posts.length} practical guides to US hotels and rental cars: where to stay, what fees mean, insurance, tolls, age rules and how to pay less.`, body: `<div class="bh"><div class="band"><h1>Hotel and rental car guides</h1><p>${posts.length} short, practical guides to choosing where to stay, understanding the fees and renting the right car in the US.</p></div></div>` + group('hotels', 'Hotel advice', p => p.type === 'H' && !p.city) + group('stay', 'Where to stay, city by city', p => p.type === 'H' && p.city) + group('cars', 'Rental car advice', p => p.type === 'C' && !p.city) + group('car-cities', 'Renting a car, city by city', p => p.type === 'C' && p.city) }, { date: POSTED, ld: [org, crumbs([['Home', '/'], ['Blog', '/blog']])] });
-  const lost = fill(page, { title: 'Page not found | FareSeekr', desc: 'This page does not exist.', head: '<meta name="robots" content="noindex">', body: '<div class="band post"><article><h1>We could not find that page</h1><p>It may have moved. Try a <a href="/#search">hotel or car search</a>, or read our <a href="/blog">travel guides</a>.</p></article></div>', footer });
+  const lost = fill(page, { title: 'Page not found | FareSeekr', desc: 'This page does not exist.', head: '<meta name="robots" content="noindex"><link rel="icon" href="/favicon.ico">', body: '<div class="band post"><article><h1>We could not find that page</h1><p>It may have moved. Try a <a href="/#search">hotel or car search</a>, or read our <a href="/blog">travel guides</a>.</p></article></div>', footer });
   fs.writeFileSync(out + '/404.html', fill(lost, { phone, tel }));
   if (cf) {
     const v = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
