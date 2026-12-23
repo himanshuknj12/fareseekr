@@ -2,14 +2,15 @@ import fs from 'node:fs';
 import './src/places.js';
 import { parse, esc, strip, inline } from './src/content.mjs';
 const env = process.env, preview = process.argv.includes('--preview');
-const out = preview ? 'preview' : 'dist', demo = preview || !env.LITEAPI_KEY;
-const test = !demo && /^sand/i.test(env.LITEAPI_KEY); // sandbox key: rates are for testing, so rate pages stay out of Google
+const cf = process.argv.includes('--cloudflare'); // Cloudflare: worker.js supplies config.js and the test-key rules
+const out = preview ? 'preview' : 'dist', demo = preview || (!cf && !env.LITEAPI_KEY);
+const test = !cf && !demo && /^sand/i.test(env.LITEAPI_KEY); // sandbox key: rates are for testing, so rate pages stay out of Google
 const site = (env.SITE_URL || 'https://fareseekr.com').replace(/\/$/, ''), phone = env.PHONE || '+1-833-708-4599', tel = phone.replace(/[^\d+]/g, '');
 const cfg = { demo, test, phone, wl: env.WHITELABEL_URL || '', car: env.CAR_PARTNER_URL || '', gtag: env.GTAG_ID || '', callConv: env.CALL_CONVERSION || '', bookConv: env.BOOK_CONVERSION || '' };
 const POSTED = '2026-12-23';
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
 for (const f of ['app.css', 'app.js', 'places.js', 'track.js']) fs.copyFileSync('src/' + f, `${out}/${f}`);
-fs.writeFileSync(out + '/config.js', 'window.CFG=' + JSON.stringify(cfg) + ';\n');
+if (!cf) fs.writeFileSync(out + '/config.js', 'window.CFG=' + JSON.stringify(cfg) + ';\n');
 const read = f => fs.readFileSync('src/' + f, 'utf8'), home = read('index.html'), page = read('page.html'), footer = read('footer.html');
 const slug = s => s.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const PLACES = globalThis.PLACES, LP = new Set(PLACES.filter(p => p[3]).map(p => p[0])), urls = [];
@@ -52,7 +53,14 @@ if (!preview) {
   }
   const group = (id, h, f) => `<section class="band bl" id="${id}"><h2>${h}</h2><div class="posts">${posts.filter(f).map(card).join('')}</div></section>`;
   write('/blog', page, { title: 'Hotel and car rental guides | FareSeekr blog', desc: `${posts.length} practical guides to US hotels and rental cars: where to stay, what fees mean, insurance, tolls, age rules and how to pay less.`, body: `<div class="bh"><div class="band"><h1>Hotel and rental car guides</h1><p>${posts.length} short, practical guides to choosing where to stay, understanding the fees and renting the right car in the US.</p></div></div>` + group('hotels', 'Hotel advice', p => p.type === 'H' && !p.city) + group('stay', 'Where to stay, city by city', p => p.type === 'H' && p.city) + group('cars', 'Rental car advice', p => p.type === 'C' && !p.city) + group('car-cities', 'Renting a car, city by city', p => p.type === 'C' && p.city) }, { date: POSTED, ld: [org, crumbs([['Home', '/'], ['Blog', '/blog']])] });
+  const lost = fill(page, { title: 'Page not found | FareSeekr', desc: 'This page does not exist.', head: '<meta name="robots" content="noindex">', body: '<div class="band post"><article><h1>We could not find that page</h1><p>It may have moved. Try a <a href="/#search">hotel or car search</a>, or read our <a href="/blog">travel guides</a>.</p></article></div>', footer });
+  fs.writeFileSync(out + '/404.html', fill(lost, { phone, tel }));
+  if (cf) {
+    const v = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
+    fs.writeFileSync(out + '/_redirects', v.redirects.flatMap(r => { const p = r.source.replace('/:p*', '/*'); return (/[*.]/.test(p) ? [p] : [p, p + '/']).map(x => `${x} ${r.destination} 301`); }).join('\n') + '\n');
+    fs.writeFileSync(out + '/_headers', '/*\n' + v.headers[0].headers.map(h => `  ${h.key}: ${h.value}`).join('\n') + '\n\nhttps://:worker.:account.workers.dev/*\n  X-Robots-Tag: noindex\n'); // test address stays out of Google
+  }
   fs.writeFileSync(out + '/robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${site}/sitemap.xml\n`);
   fs.writeFileSync(out + '/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + urls.map(([u, d]) => `<url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('') + '</urlset>');
 }
-console.log(`${posts.length} posts, ${urls.length} indexable page(s) in ${out}/, ${demo ? 'SAMPLE DATA' : test ? 'TEST RATES (sandbox key)' : 'live rates'}`);
+console.log(`${posts.length} posts, ${urls.length} indexable page(s) in ${out}/, ${cf ? 'Cloudflare build' : demo ? 'SAMPLE DATA' : test ? 'TEST RATES (sandbox key)' : 'live rates'}`);

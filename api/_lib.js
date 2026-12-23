@@ -1,7 +1,6 @@
-const BASE = 'https://api.liteapi.travel/v3.0';
 
 export async function lite(path, body) {
-  const r = await fetch(BASE + path, {
+  const r = await fetch((process.env.LITEAPI_BASE || 'https://api.liteapi.travel/v3.0') + path, {
     method: body ? 'POST' : 'GET',
     headers: { 'X-API-Key': process.env.LITEAPI_KEY, accept: 'application/json', 'content-type': 'application/json' },
     body: body ? JSON.stringify(body) : undefined,

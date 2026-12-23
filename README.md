@@ -6,6 +6,9 @@ Hotel and rental car search for US travelers. No framework, no packages to insta
 Vercel builds the site from this folder; `vercel.json` holds the settings. Variables are listed in `.env.example`.
 With a sandbox `LITEAPI_KEY` (starts with `sand`), visitors see a "Test rates" note and hotel rate pages stay out of Google. Both end when you add the production key and redeploy.
 
+## Cloudflare (free plan, allows business sites)
+Import this repository in Workers & Pages. Build command `npm run build:cloudflare`, deploy command `npx wrangler deploy`. Add `LITEAPI_KEY` as a secret under Settings > Variables and Secrets.
+
 ## Content
 - `content/1` to `content/4`: the 100 blog posts, in plain text. Edit, save and redeploy.
 - `content/pages.txt`: about, contact, FAQs, refund, terms and privacy pages, at the same addresses as the old site.
