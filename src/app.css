@@ -48,3 +48,4 @@ dialog{border:0;border-radius:18px;padding:0;width:min(820px,calc(100vw - 24px))
 .side p{margin-top:8px}.rvi{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}.rvi h2{font-size:24px}.rvi ul{padding-left:22px}.rvi li{margin-top:7px}@media(max-width:700px){.rvi,.pickt{grid-template-columns:1fr}.rvi h2+ul{margin-bottom:20px}}
 .btn.bl{padding-block:0}
 .price{max-width:230px}.offer{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}@media(max-width:700px){.price{max-width:none}}
+.callbar{display:none}@media(max-width:700px){.callbar{display:block;position:fixed;z-index:15;inset:auto 0 0;background:var(--sun);color:#10213f;text-align:center;text-decoration:none;padding:9px 12px calc(9px + env(safe-area-inset-bottom));box-shadow:0 -4px 18px #0004}.callbar b{display:block;font-size:19px;font-weight:900;line-height:1.25}.callbar span{font-size:13px}body{padding-bottom:62px}#tray{bottom:76px}}
