@@ -18,4 +18,7 @@ const ok = await call({ place: 'Miami, FL', checkin: iso(9), checkout: iso(11) }
 assert.equal(ok.s, 200); assert.equal(ok.b.hotels[0].stars, 4); assert.equal(ok.b.hotels[0].offers[0].total, 200); assert.equal(ok.b.nights, 2);
 const dup = merge({ data: [{ hotelId: 'h', roomTypes: [{ rates: [rate(1, 90, [])] }, { rates: [rate(1, 80, [])] }] }], hotels: [{ id: 'h', name: 'H' }] });
 assert.equal(dup[0].offers.length, 1); assert.equal(dup[0].offers[0].total, 80);
+let calls = 0; const good = globalThis.fetch;
+globalThis.fetch = async u => ++calls === 1 ? { ok: false, status: 429 } : good(u);
+assert.equal((await call({ place: 'Miami, FL', checkin: iso(9), checkout: iso(11) })).s, 200, 'a busy supplier is retried');
 console.log('all tests passed');

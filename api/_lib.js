@@ -1,5 +1,5 @@
 
-export async function lite(path, body) {
+export async function lite(path, body, tries = 3) {
   const r = await fetch((process.env.LITEAPI_BASE || 'https://api.liteapi.travel/v3.0') + path, {
     method: body ? 'POST' : 'GET',
     headers: { 'X-API-Key': process.env.LITEAPI_KEY, accept: 'application/json', 'content-type': 'application/json' },
@@ -7,6 +7,8 @@ export async function lite(path, body) {
     signal: AbortSignal.timeout(15000)
   });
   if (r.status === 204) return { data: [] };
+  // Test keys allow 5 requests a second, production keys 250: wait briefly and try again.
+  if (r.status === 429 && tries > 0) { await new Promise(f => setTimeout(f, (4 - tries) * 700 + Math.random() * 900)); return lite(path, body, tries - 1); }
   if (!r.ok) throw new Error('Supplier returned ' + r.status);
   return r.json();
 }

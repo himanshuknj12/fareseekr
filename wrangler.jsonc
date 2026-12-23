@@ -5,7 +5,7 @@
   "compatibility_flags": ["nodejs_compat"],
   // Keeps variables and secrets that were added in the Cloudflare dashboard
   "keep_vars": true,
-  "vars": { "HOTEL_LIMIT": "80" },
+  "vars": { "HOTEL_LIMIT": "110" },
   "observability": { "enabled": true },
   "assets": {
     "directory": "./dist",

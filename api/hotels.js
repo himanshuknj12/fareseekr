@@ -13,7 +13,7 @@ export default async function (req, res) {
     const max = Number(process.env.HOTEL_LIMIT) || 150; // Cloudflare's free plan has a small processing budget per search
     const [rates, stat] = await Promise.all([
       lite('/hotels/rates', { placeId, checkin: trip.checkin, checkout: trip.checkout, occupancies: trip.occupancies,
-        currency: 'USD', guestNationality: 'US', maxRatesPerHotel: max < 150 ? 4 : 6, includeHotelData: true, limit: max, timeout: 10 }),
+        currency: 'USD', guestNationality: 'US', maxRatesPerHotel: max < 150 ? 3 : 6, includeHotelData: true, limit: max, timeout: 10 }),
       lite('/data/hotels?limit=' + Math.round(max * 1.3) + '&placeId=' + encodeURIComponent(placeId)).catch(() => ({ data: [] })) // stars and review counts only
     ]);
     res.setHeader('Cache-Control', 's-maxage=300'); // repeat ad clicks on one search reuse one supplier call
