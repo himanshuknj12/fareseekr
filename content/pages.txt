@@ -36,7 +36,7 @@ A: No. We are an independent travel booking assistance platform. Third-party pro
 Q: Can I book a hotel by phone?
 A: Yes. Call {{phone}}. The agent confirms the full total, our service fee and the cancellation terms before you pay.
 Q: Do you charge a fee?
-A: Yes. Hotel bookings carry a [service fee](/service-fees) of $35 to $350, depending on the price. It is included in the hotel totals on this site and is non-refundable once the booking is confirmed. For rental cars, we tell you any fee before you pay.
+A: Yes. Hotel bookings carry a [service fee](/service-fees) of 10% of the hotel total, with a minimum of $15 and a maximum of $99. It is included in the hotel totals on this site and is non-refundable once the booking is confirmed. For rental cars, we tell you any fee before you pay.
 Q: Can prices change?
 A: Yes. Providers set prices and availability, and both can change until a booking is confirmed.
 Q: How do I cancel?
@@ -244,16 +244,14 @@ A: Often, but the supplier decides. Tell us as early as you can. The name should
 
 @@service-fees
 T: Service fees
-D: What FareSeekr charges for a hotel booking, from $35 to $350. The fee is included in every hotel total we show.
-FareSeekr charges a fee for each hotel booking we make for you. It is already included in every hotel total on this website, so nothing is added later.
+D: What FareSeekr charges for a hotel booking: 10% of the hotel total, minimum $15, maximum $99. It is included in every hotel total we show.
+FareSeekr charges a fee for each hotel booking we make for you: 10% of the hotel total, with a minimum of $15 and a maximum of $99. It is already included in every hotel total on this website, so nothing is added later.
 [fee table]
 ## How it works
 - The fee is per booking, not per night or per room.
-- It depends on the hotel total for the whole stay, including the taxes and hotel fees the supplier lists.
+- We work it out from the hotel total for the whole stay, including the taxes and hotel fees the supplier lists. We round it down to the nearest dollar.
 - It pays for comparing options, making the booking and helping you with it by phone or email.
 - You can always book directly with the hotel instead, where our fee does not apply.
-## Example
-A stay costs $300 at the hotel. Our fee is $75, so the total you see on this website is $375.
 ## Refunds
 Our fee is non-refundable once the booking is confirmed, even if the hotel offers free cancellation. See the [refund policy](/refund-returns-policy).
 ## Changes and rental cars

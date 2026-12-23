@@ -1,3 +1,3 @@
-// FareSeekr's own fee per hotel booking: [hotel total below, fee]. Used in every price and on the service fee page.
-export const TIERS = [[100, 35], [200, 50], [350, 75], [500, 100], [1000, 175], [1500, 250], [2500, 350]];
-export const serviceFee = total => (TIERS.find(([under]) => total < under) || TIERS.at(-1))[1]; // $2,500 and over: highest published fee
+// FareSeekr's own fee per hotel booking, used in every price and on the service fee page.
+export const FEE = { rate: 0.10, min: 15, max: 99 };
+export const serviceFee = total => Math.min(FEE.max, Math.max(FEE.min, Math.floor(total * FEE.rate + 1e-9))); // whole dollars, rounded down

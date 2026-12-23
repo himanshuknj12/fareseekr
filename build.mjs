@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import './src/places.js';
 import { parse, esc, strip, inline } from './src/content.mjs';
-import { TIERS, serviceFee } from './api/_service.js';
+import { FEE, serviceFee } from './api/_service.js';
 const env = process.env, preview = process.argv.includes('--preview');
 const cf = process.argv.includes('--cloudflare'); // Cloudflare: worker.js supplies config.js and the test-key rules
 const out = preview ? 'preview' : 'dist', demo = preview || (!cf && !env.LITEAPI_KEY);
@@ -45,8 +45,8 @@ if (!preview) {
   const pages = parse('content/pages.txt', { phone, tel }), rv = pages.find(p => p.slug === 'reservations');
   const items = list => list.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${esc(q)}</summary><p>${inline(a)}</p></details>`).join('');
   write('/reservations', page, { title: esc(rv.title), desc: esc(rv.desc), body: fill(read('reservations.html'), { info: rv.html.replace(/<h2>/g, '</div><div><h2>').replace('</div>', '') + '</div>', faq: items(rv.faq) }) }, { ld: [org, faqLd(rv.faq), crumbs([['Home', '/'], ['Reservations', '/reservations']])] });
-  const lo = i => i ? TIERS[i - 1][0] : 0, money = n => '$' + n.toLocaleString('en-US');
-  const feeTable = '<div class="scroll"><table><tr><th>Hotel total before our fee</th><th>Our fee per booking</th></tr>' + TIERS.map(([u, f], i) => `<tr><td>${i ? `${money(lo(i))} to ${money(u - 1)}.99` : `Under ${money(u)}`}</td><td>${money(f)}</td></tr>`).join('') + `<tr><td>${money(TIERS.at(-1)[0])} or more</td><td>${money(serviceFee(1e9))}</td></tr></table></div>`;
+  const money = n => '$' + n.toLocaleString('en-US');
+  const feeTable = '<div class="scroll"><table><tr><th>Hotel total before our fee</th><th>Our fee</th><th>Total you see</th></tr>' + [100, 200, 350, 500, 990, 2000].map(n => `<tr><td>${money(n)}</td><td>${money(serviceFee(n))}</td><td>${money(n + serviceFee(n))}</td></tr>`).join('') + '</table></div>';
   for (const p of pages) p.html = p.html.replace('<p>[fee table]</p>', feeTable);
   for (const p of pages.filter(p => p !== rv)) write('/' + p.slug, page, { title: esc(p.title) + (/FareSeekr/.test(p.title) ? '' : ' | FareSeekr'), desc: esc(p.desc), body: `<div class="band post"><article><p class="crumb"><a href="/">Home</a></p><h1>${esc(p.title)}</h1>${p.html}${p.faqHtml}</article></div>` }, { ld: [org] });
   for (const p of posts) {
