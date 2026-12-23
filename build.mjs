@@ -9,12 +9,12 @@ const site = (env.SITE_URL || 'https://fareseekr.com').replace(/\/$/, ''), phone
 const cfg = { demo, test, phone, wl: env.WHITELABEL_URL || '', car: env.CAR_PARTNER_URL || '', gtag: env.GTAG_ID || '', callConv: env.CALL_CONVERSION || '', bookConv: env.BOOK_CONVERSION || '' };
 const POSTED = '2026-12-23';
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
-for (const f of ['app.css', 'app.js', 'places.js', 'track.js']) fs.copyFileSync('src/' + f, `${out}/${f}`);
+for (const f of ['app.css', 'app.js', 'places.js', 'track.js', 'reservations.js']) fs.copyFileSync('src/' + f, `${out}/${f}`);
 if (!cf) fs.writeFileSync(out + '/config.js', 'window.CFG=' + JSON.stringify(cfg) + ';\n');
 const read = f => fs.readFileSync('src/' + f, 'utf8'), home = read('index.html'), page = read('page.html'), footer = read('footer.html');
 const slug = s => s.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const PLACES = globalThis.PLACES, LP = new Set(PLACES.filter(p => p[3]).map(p => p[0])), urls = [];
-const org = { '@type': 'TravelAgency', '@id': site + '/#org', name: 'FareSeekr', url: site + '/', telephone: phone, email: 'support@fareseekr.com', legalName: 'ThirstyCamel Tours and Travel Private Limited', address: { '@type': 'PostalAddress', streetAddress: 'D-24, 1st Floor, Om Vihar, Uttam Nagar', addressLocality: 'New Delhi', postalCode: '110059', addressCountry: 'IN' } };
+const org = { '@type': 'TravelAgency', '@id': site + '/#org', name: 'FareSeekr', url: site + '/', telephone: phone, email: 'support@fareseekr.com', legalName: 'ThirstyCamel Tours and Travel Private Limited' };
 const crumbs = list => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site + path })) });
 const fill = (t, v) => { for (const k in v) t = t.replaceAll(`{{${k}}}`, () => v[k]); return t; };
 function write(path, tpl, v, { index = true, ld = [], type = 'website', date } = {}) {
@@ -41,7 +41,10 @@ if (!preview) {
     write('/hotels/' + slug(n), home, { title: `Hotels in ${c}: compare total prices | FareSeekr`, desc: `Compare ${n} hotels by full stay price, guest rating and cancellation terms.`, h1: `Hotels in ${c}`, sub: 'Compare the full stay price, guest rating and cancellation terms.', tab: 'hotels', city: c, guides: about('H'), faqh: `${n} hotel questions`, faq: faq('hotels/' + slug(n)) }, { index: !test, ld: [org, faqLd(FAQ['hotels/' + slug(n)]), crumbs([['Home', '/'], [`Hotels in ${n}`, '/hotels/' + slug(n)]])] });
     write('/car-rentals/' + slug(n), home, { title: `Car rentals in ${c} | FareSeekr`, desc: `Pick the right rental car for your ${n} trip by seats, bags and fuel use.`, h1: `Car rentals in ${c}`, sub: 'Choose by seats, bags and fuel use, then check prices for your dates.', tab: 'cars', city: c, guides: about('C'), faqh: `${n} car rental questions`, faq: faq('car-rentals/' + slug(n)) }, { ld: [org, faqLd(FAQ['car-rentals/' + slug(n)]), crumbs([['Home', '/'], [`Car rentals in ${n}`, '/car-rentals/' + slug(n)]])] });
   }
-  for (const p of parse('content/pages.txt', { phone, tel })) write('/' + p.slug, page, { title: esc(p.title) + (/FareSeekr/.test(p.title) ? '' : ' | FareSeekr'), desc: esc(p.desc), body: `<div class="band post"><article><p class="crumb"><a href="/">Home</a></p><h1>${esc(p.title)}</h1>${p.html}${p.faqHtml}</article></div>` }, { ld: [org] });
+  const pages = parse('content/pages.txt', { phone, tel }), rv = pages.find(p => p.slug === 'reservations');
+  const items = list => list.map(([q, a], i) => `<details${i ? '' : ' open'}><summary>${esc(q)}</summary><p>${inline(a)}</p></details>`).join('');
+  write('/reservations', page, { title: esc(rv.title), desc: esc(rv.desc), body: fill(read('reservations.html'), { info: rv.html.replace(/<h2>/g, '</div><div><h2>').replace('</div>', '') + '</div>', faq: items(rv.faq) }) }, { ld: [org, faqLd(rv.faq), crumbs([['Home', '/'], ['Reservations', '/reservations']])] });
+  for (const p of pages.filter(p => p !== rv)) write('/' + p.slug, page, { title: esc(p.title) + (/FareSeekr/.test(p.title) ? '' : ' | FareSeekr'), desc: esc(p.desc), body: `<div class="band post"><article><p class="crumb"><a href="/">Home</a></p><h1>${esc(p.title)}</h1>${p.html}${p.faqHtml}</article></div>` }, { ld: [org] });
   for (const p of posts) {
     const hotel = p.type === 'H', kind = hotel ? 'hotels' : 'car-rentals', pl = PLACES.find(x => x[0] === p.city), where = pl ? `${pl[0]}, ${pl[1]}` : '';
     const link = pl ? (LP.has(p.city) ? `/${kind}/${slug(p.city)}` : `/?t=${hotel ? 'hotels' : 'cars'}&amp;place=${encodeURIComponent(where)}#search`) : `/?t=${hotel ? 'hotels' : 'cars'}#search`;

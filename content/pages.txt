@@ -8,10 +8,12 @@ FareSeekr is an independent travel booking assistance platform. We do not provid
 - Connect you with third-party providers who complete the booking.
 ## Our role
 FareSeekr acts solely as an intermediary. All bookings are fulfilled by independent third-party providers. We do not own, operate or control any hotels, rental cars, travel services or inventory.
-## Fees
-FareSeekr may charge a service or assistance fee. We disclose it before you confirm. See our [refund policy](/refund-returns-policy).
+## How we earn money
+We may earn a commission from a supplier when you book, and we may charge a service or assistance fee. We tell you about any fee before you pay. See our [refund policy](/refund-returns-policy).
 ## Who runs FareSeekr
-FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India.
+FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited. Its registered address is in our [terms and conditions](/terms-conditions).
+## Who we are not
+We are not a hotel, a car rental company or an airline. We are not their customer service and we are not an official or authorized site for any of them, unless we clearly say so. Read our [disclaimer](/disclaimer).
 @@contact-us
 T: Contact FareSeekr
 D: Call or email FareSeekr for help comparing hotels and rental cars, or with a booking you made through us.
@@ -19,8 +21,10 @@ D: Call or email FareSeekr for help comparing hotels and rental cars, or with a 
 Call [{{phone}}](tel:{{tel}}). An agent can compare options, explain the full price and help with a booking you made through us.
 ## Email
 [support@fareseekr.com](mailto:support@fareseekr.com)
-## Mailing address
-ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India
+## Already booked with us?
+Use the [reservations page](/reservations) to send us your booking number and request.
+## Who you are contacting
+You are contacting FareSeekr, operated by ThirstyCamel Tours and Travel Private Limited. This is not the phone line of a hotel or rental company. Our legal details are in the [terms and conditions](/terms-conditions).
 ## Before you call
 Have your dates, destination, number of travelers and any booking number ready. We will never ask for a one-time code from your bank.
 FareSeekr is an independent service. If you need the front desk of a hotel or a rental company's own roadside help, please contact that company directly.
@@ -143,7 +147,7 @@ FareSeekr is an independent travel booking assistance platform. We do not provid
 If you provide information about other individuals, you confirm that you have the authority to share such information and allow us to use it as described.
 ## 2. How we collect your information
 We and our service providers may collect your information in the following ways:
-- Through our website: when you submit a request, fill out forms, or interact with our services.
+- Through our website: when you submit a request, fill out forms, or interact with our services. The form on our [reservations page](/reservations) prepares an email in your own email app. We receive those details only when you send that email.
 - Offline: when you contact our support team via phone, email, or other communication channels.
 - From third-party sources: including partners, service providers, or publicly available sources, as permitted by law.
 ## 3. How we use your information
@@ -185,3 +189,53 @@ We may update this Privacy Policy from time to time. Continued use of our websit
 ## 13. Contact information
 Email: [support@fareseekr.com](mailto:support@fareseekr.com)
 Mailing address: ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India
+
+@@disclaimer
+T: Disclaimer
+D: FareSeekr is an independent travel booking service. Read who we are, who we are not, how prices work and how we earn money.
+Please read this page before you book or call.
+## We are independent
+FareSeekr is an independent travel booking service. We are not a hotel, a car rental company, an airline or a government agency. We are not affiliated with, endorsed by, sponsored by or authorized by any of them, unless we clearly say so on the page.
+## Our phone line
+The number on this website reaches FareSeekr. It is not the reservations desk or customer service line of any hotel or rental company. If you booked directly with a hotel, a rental company or another website, please contact that company.
+## Names and trademarks
+Hotel, brand and company names and photos belong to their owners. We show them only to identify the property or service you are comparing. Their use does not mean the owner endorses FareSeekr.
+## Prices and availability
+Suppliers set prices and availability. Both can change at any time until your booking is confirmed. Hotel totals include the taxes and mandatory fees that the supplier lists. Some local taxes or charges may be payable at the property, and we label them when the supplier tells us. Check the final total before you pay.
+## How we earn money
+We may earn a commission from a supplier when you book. We may also charge a service or assistance fee, which we disclose before you pay. See the [refund policy](/refund-returns-policy).
+## Changes, cancellations and refunds
+The supplier's rules decide whether a booking can be changed, canceled or refunded. We can send your request and follow it up, but we cannot guarantee the result.
+## Travel guides
+Our articles are general information, not legal, insurance or financial advice. Rules and fees change, so confirm them with the company involved.
+## Who operates this website
+FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited. The registered address is in our [terms and conditions](/terms-conditions).
+@@reservations
+T: FareSeekr reservations: help with your booking
+D: Booked a hotel or rental car with FareSeekr? Send us your booking number and name to ask for a change, a cancellation or a refund update.
+## Before you contact us about a hotel
+- Find your booking number and the lead guest's full name.
+- Check the cancellation deadline on your confirmation. It is often in the hotel's local time.
+- Arriving late? Call the hotel too, so it does not mark you as a no-show.
+## Before you contact us about a rental car
+- Find your booking number and the main driver's full name.
+- Have your new pick-up or drop-off time and place ready.
+- Changing the time or place can change the price, so ask for the new total first.
+Q: Where do I find my booking number?
+A: Look at the confirmation you received when you booked with FareSeekr. If you cannot find it, email [support@fareseekr.com](mailto:support@fareseekr.com) from the address you used to book.
+Q: I booked directly with a hotel or on another website. Can you help?
+A: We cannot see or change that booking. Please contact the company that sent your confirmation. FareSeekr is independent and is not the customer service line for any hotel or rental company.
+Q: Will you ask for a PIN, password or card number?
+A: Not on this page. Never share a PIN from another booking website, a password or a one-time code from your bank with anyone who calls or emails you.
+Q: How do I cancel a hotel or car rental booking?
+A: Send us your booking number and full name, and choose "Cancel my booking". We pass the request to the supplier. Your booking is canceled only when you receive a cancellation confirmation.
+Q: Will I get a refund?
+A: The supplier's cancellation terms decide. We cannot guarantee a refund. Our own service fee is non-refundable once a booking is confirmed. See the [refund policy](/refund-returns-policy).
+Q: How long does a refund take?
+A: It depends on the supplier and how you paid. In many cases the whole process can take 60 to 90 days from your request.
+Q: Is there a fee to change my booking?
+A: The supplier may charge for a change, and we may charge a service fee. Ask for the full cost before you agree.
+Q: What if my rental car breaks down?
+A: Get to a safe place first. Call 911 if anyone is hurt or in danger. Then call the roadside number on your rental agreement, because the rental company arranges help or a replacement.
+Q: Can I correct a name on my booking?
+A: Often, but the supplier decides. Tell us as early as you can. The name should match the ID you will show at check-in or at the rental counter.

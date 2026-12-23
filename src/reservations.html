@@ -1,0 +1,19 @@
+<div class="band post rv"><article><p class="crumb"><a href="/">Home</a></p><h1>Get help with your FareSeekr booking</h1>
+<p>Use this page only for a hotel or rental car you booked with FareSeekr. We are independent, so we cannot see bookings made directly with a hotel, a rental company or another website.</p>
+<form id="rv" novalidate>
+<fieldset class="pickt"><legend>What did you book?</legend>
+<label><input type="radio" name="type" value="Hotel"><b>Hotel</b><span>Rooms, dates or guest names</span></label>
+<label><input type="radio" name="type" value="Car rental"><b>Car rental</b><span>Pick-up, drop-off or driver</span></label></fieldset>
+<div id="rvf" hidden>
+<label for="ref"><span id="refl">Booking number or customer reference number</span><input id="ref" autocomplete="off" maxlength="40" aria-describedby="refh"></label><p class="hint" id="refh">It is on the confirmation you received when you booked with us.</p>
+<div class="two"><label for="fn">First name<input id="fn" autocomplete="given-name" maxlength="60"></label><label for="ln">Last name<input id="ln" autocomplete="family-name" maxlength="60"></label></div>
+<label for="need">What do you need?<select id="need"></select></label>
+<p class="hint">Please do not send card numbers, passwords, one-time codes or a PIN from another booking website. We will never ask for them on this page.</p>
+<p id="rverr" role="alert"></p>
+<button class="go">Continue</button></div></form>
+<div id="rvdone" hidden tabindex="-1"><h2>One last step: send the email</h2><p>Your email app should open with the details filled in. <b>Nothing reaches us until you press send.</b></p><pre id="rvmsg"></pre><div class="act"><a class="btn" id="rvmail">Open email again</a><button class="btn alt" id="rvcopy">Copy details</button><a class="btn bl" href="tel:{{tel}}" data-call="reservations">Call {{phone}}</a></div><p>If your email app did not open, copy the details and send them to <a href="mailto:support@fareseekr.com">support@fareseekr.com</a>.</p><p><button class="lnk" id="rvback">Change my details</button></p></div>
+<noscript><p>Email your booking number and full name to <a href="mailto:support@fareseekr.com">support@fareseekr.com</a>, or call <a href="tel:{{tel}}">{{phone}}</a>.</p></noscript></article>
+<aside class="side"><div class="cta"><h3>Prefer to talk?</h3><p>Have your booking number and the traveler's full name ready.</p><a class="btn" href="tel:{{tel}}" data-call="reservations">{{phone}}</a></div><div><h3>Urgent on the road?</h3><p>Call the hotel's front desk, or the roadside number on your rental agreement. They can act faster than we can. In an emergency in the US, call 911.</p></div></aside></div>
+<section class="band rvi">{{info}}</section>
+<section class="band help" id="help"><h2>Customer service questions</h2><div>{{faq}}</div></section>
+<script src="/reservations.js" defer></script>
