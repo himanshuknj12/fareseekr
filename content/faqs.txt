@@ -1,0 +1,229 @@
+@@home
+Q: How do I find cheap hotels without hidden fees?
+A: Compare the total for the whole stay, not the nightly rate. Add any resort fee, parking and taxes before you choose. Our guide to [hotel resort fees](/blog/hotel-resort-fees-explained) shows the sum.
+Q: When is the best time to book a hotel?
+A: Book event weekends as soon as you know the date, and ordinary city breaks two to six weeks ahead. A refundable rate lets you rebook if the price falls. See [when to book by trip type](/blog/best-time-to-book-a-hotel).
+Q: How much does it cost to rent a car in the US?
+A: It depends on the city, dates and car class, and taxes and airport fees can add a quarter or more. Our [car rental cost guide](/blog/how-much-does-it-cost-to-rent-a-car) helps you build a realistic total.
+Q: Can I rent a car under 25?
+A: Usually yes. Most large companies rent from 21 and add a daily young driver fee. Read [five ways to pay less under 25](/blog/renting-a-car-under-25).
+Q: Do I need to buy rental car insurance?
+A: Check your own auto policy and credit card first, because you may already be covered for damage to the car. Liability cover is a separate question. Start with [rental car insurance explained](/blog/rental-car-insurance-explained).
+Q: Can I get a hotel with free cancellation?
+A: Yes. Tick the free cancellation filter in the results and note the deadline, which normally follows the hotel's local time. See [how cancellation deadlines work](/blog/hotel-cancellation-deadlines).
+@@hotels/las-vegas
+Q: How do I find cheap hotels in Las Vegas?
+A: Search Sunday to Thursday, avoid big convention weeks and compare totals with the resort fee included. Downtown and off-Strip hotels often cost less than the center Strip.
+Q: Which Las Vegas hotels have no resort fee?
+A: A few hotels, mostly away from the center Strip, do not charge one. Open the price details for your dates, since policies change, and check parking too.
+Q: Is it better to stay on the Strip or Downtown?
+A: Choose the Strip for shows and big resorts, and Downtown for shorter walks and lower prices. Compare both in our [Las Vegas area guide](/blog/where-to-stay-in-las-vegas).
+Q: How old do you have to be to book a hotel in Las Vegas?
+A: Many Las Vegas resorts require guests to be 21 at check-in. Confirm with the property before you pay.
+@@hotels/orlando
+Q: What is the best area for hotels near Disney World?
+A: Lake Buena Vista is closest. Kissimmee usually offers more space for the money, but you will drive to the parks. See our [Orlando area guide](/blog/where-to-stay-in-orlando).
+Q: Which hotels are close to Universal Orlando?
+A: Look at the northern end of International Drive for the original parks and the southern end for Epic Universe.
+Q: Do Orlando hotels offer free shuttles to the parks?
+A: Many do, but schedules vary widely. Ask how often the shuttle runs, which parks it serves and whether you need to reserve a seat.
+Q: Do Orlando hotels charge resort fees?
+A: Many do, including midrange hotels. Compare the total for your stay and add theme park parking if you plan to drive.
+@@hotels/miami
+Q: Where can I find cheap hotels in Miami?
+A: Start with Doral and the airport area, where parking tends to cost less and breakfast is often included. Late summer is usually the cheapest season at the beach.
+Q: Is it better to stay in South Beach or Downtown Miami?
+A: Stay in South Beach to walk to the sand, or Downtown and Brickell for restaurants and cruises. Our [Miami area guide](/blog/where-to-stay-in-miami) compares them.
+Q: Which Miami hotels are best before a cruise?
+A: Downtown and Brickell hotels are a short ride from PortMiami. Ask about luggage storage and cruise parking before you book.
+Q: Do Miami Beach hotels charge for parking?
+A: Most do, and many offer valet only. If you are staying on the beach for the whole trip, you may not need a car.
+@@hotels/new-york
+Q: How do I find cheap hotels in New York City?
+A: Travel in January or February, include a Sunday night and look at Long Island City or Lower Manhattan near a subway station. Our [New York area guide](/blog/where-to-stay-in-new-york-city) has the details.
+Q: What is the best area to stay in New York for a first visit?
+A: Midtown is the simplest for theaters and transit. Choose the hotel by its distance to a subway station with several lines.
+Q: Do New York hotels charge a destination fee?
+A: Many do. Check the total for the stay, which should include any mandatory fee.
+Q: Is hotel parking expensive in Manhattan?
+A: Yes, garages are costly, and driving at or below 60th Street also brings a congestion toll. Most visitors do better without a car.
+@@hotels/los-angeles
+Q: What is the best area to stay in Los Angeles without a car?
+A: Santa Monica, Hollywood and Downtown all have Metro rail. Stay near a station and plan one area each day.
+Q: Where are the best hotels near LAX for an early flight?
+A: Look along Century Boulevard and check that the shuttle runs at the hour you need. Do not use the airport as a sightseeing base.
+Q: How do I find cheap hotels in Los Angeles?
+A: Compare Pasadena and areas near rail stations with the beach towns, then add nightly parking. See our [Los Angeles area guide](/blog/where-to-stay-in-los-angeles).
+Q: Should I stay in Los Angeles or Anaheim for Disneyland?
+A: Stay in Anaheim on your park days. It is about an hour from central Los Angeles in typical traffic.
+@@hotels/san-diego
+Q: Which area of San Diego is best for families?
+A: Mission Bay has calm water, bike paths and SeaWorld nearby. Check for resort and parking fees. More in our [San Diego area guide](/blog/where-to-stay-in-san-diego).
+Q: Where can I find cheap hotels in San Diego?
+A: Mission Valley and Hotel Circle usually have lower rates than the coast. You will need the trolley, a ride or a car to reach the beach.
+Q: What are the best hotels near the San Diego Convention Center?
+A: Search the Gaslamp Quarter and Marina district, both within walking distance. Book very early for Comic-Con week in July.
+Q: Are San Diego beach hotels cheaper in the fall?
+A: Often, once summer holidays end. September can also bring warmer, clearer days than June.
+@@hotels/chicago
+Q: What is the best area to stay in Chicago?
+A: The Loop suits sightseeing by train, and River North suits restaurants and nightlife. Our [Chicago area guide](/blog/where-to-stay-in-chicago) compares six areas.
+Q: When are Chicago hotels cheapest?
+A: January and February are usually the lowest. Prices rise for summer festivals and large conventions at McCormick Place.
+Q: Are there good hotels near O'Hare with a train to the city?
+A: Yes. Rosemont hotels are near the Blue Line, which runs to the Loop around the clock.
+Q: How much is hotel parking in downtown Chicago?
+A: It varies by hotel and can be one of the largest extras on the bill. Ask for the nightly price or reserve a public garage.
+@@hotels/nashville
+Q: How do I find cheap hotels in Nashville?
+A: Stay Sunday to Thursday, and compare Midtown and the airport area with Downtown. Weekend prices can be several times higher.
+Q: Which Nashville hotels are within walking distance of Broadway?
+A: Search Downtown and SoBro. Ask for a high floor away from the street, since music runs late. See our [Nashville area guide](/blog/where-to-stay-in-nashville).
+Q: Where should I stay for the Grand Ole Opry?
+A: Choose the Opryland area, about 15 to 20 minutes from Downtown by car.
+Q: Do downtown Nashville hotels have self-parking?
+A: Many offer valet only. Ask for the nightly charge before you decide to bring a car.
+@@hotels/denver
+Q: What is the best area to stay in Denver without a car?
+A: LoDo, near Union Station. The A Line train runs there from the airport.
+Q: Where should I stay in Denver before skiing?
+A: Golden and Lakewood put you closest to I-70 and often have free parking. Our [Denver area guide](/blog/where-to-stay-in-denver) explains the timing.
+Q: Are hotels near Denver airport close to Downtown?
+A: No. The airport is about 25 miles away, so book there only for a very early or late flight.
+Q: Which hotels are near Red Rocks?
+A: Search Golden, Lakewood and Morrison. Arrange your ride back in advance on concert nights.
+@@hotels/phoenix
+Q: When are Phoenix hotels cheapest?
+A: Summer, when afternoon heat pushes resort prices down. January to April is peak season.
+Q: Is it better to stay in Phoenix or Scottsdale?
+A: Choose Downtown Phoenix for events and light rail, and Scottsdale for resorts and dining on foot. Compare them in our [Phoenix area guide](/blog/where-to-stay-in-phoenix).
+Q: Where should I stay for spring training?
+A: Old Town Scottsdale, Tempe and Mesa are near several ballparks. Reserve early for February and March.
+Q: Do Scottsdale resorts charge resort fees?
+A: Many do, and some have valet-only parking. Compare the total for the stay.
+@@hotels/honolulu
+Q: How do I find cheap hotels in Waikiki?
+A: Look one or two blocks back from the beach and travel in late spring or early fall. Then add the resort fee and parking before you compare.
+Q: What taxes are added to Honolulu hotels?
+A: Hawaii's state lodging tax rose to 11% in January 2026, and county and general excise taxes are added to it. See the [Honolulu area guide](/blog/where-to-stay-in-honolulu).
+Q: Do I need a car if I stay in Waikiki?
+A: Not every day. Many visitors rent one for a day or two and avoid several nights of hotel parking.
+Q: What is the difference between ocean view and ocean front?
+A: Ocean front faces the water directly. Ocean view may be from the side or at a distance, so ask which direction the room faces.
+@@hotels/atlanta
+Q: What is the best area to stay in Atlanta?
+A: Midtown is the best all-rounder, with MARTA stations, museums and restaurants. Our [Atlanta area guide](/blog/where-to-stay-in-atlanta) covers the others.
+Q: Which Atlanta hotels are near Mercedes-Benz Stadium?
+A: Search Downtown, close to the stadium, State Farm Arena and the convention center. Prices follow the event calendar.
+Q: Are there hotels at Atlanta airport with a free shuttle?
+A: Many offer one, and the free ATL SkyTrain reaches several hotels near the convention center by the airport. Confirm the hours.
+Q: Where can families stay in Atlanta?
+A: Downtown near Centennial Olympic Park is close to the aquarium. Midtown is calmer in the evening.
+@@car-rentals/las-vegas
+Q: Where do I pick up a rental car at Las Vegas airport?
+A: At a shared rental car center a few miles from the terminals. Free shuttles run there all day.
+Q: Do I need a rental car in Las Vegas?
+A: Not on the Strip. Rent for the days you visit Red Rock Canyon, Hoover Dam or the Grand Canyon. See our [Las Vegas car rental guide](/blog/renting-a-car-in-las-vegas).
+Q: Is it cheaper to rent a car on the Strip or at the airport?
+A: It changes by date. Compare the full totals, because airport rentals carry extra fees and Strip desks have fewer cars.
+Q: Can I drive a rental car to the Grand Canyon?
+A: Yes, on paved roads. The West Rim is a little over two hours away and the South Rim more than four.
+@@car-rentals/orlando
+Q: Which airport should I choose for Orlando car rental?
+A: Match your flight: MCO is Orlando International and SFB is Sanford, about 40 minutes away. Booking the wrong one is a common mistake.
+Q: Do rental cars in Orlando need a toll pass?
+A: Many expressways are cashless. Ask the rental company for its daily toll program fee, or set your navigation to avoid tolls.
+Q: What size rental car do I need for a family of four?
+A: With four large suitcases, look at a standard SUV or minivan. Our [Orlando car rental guide](/blog/renting-a-car-in-orlando) has more tips.
+Q: Is minivan rental in Orlando worth it?
+A: For five or more people, usually. Book early for school holidays, since companies keep fewer minivans than SUVs.
+@@car-rentals/miami
+Q: How do I get to the rental cars at Miami airport?
+A: Take the free MIA Mover train from the terminal to the rental car center.
+Q: How do tolls work with a Miami rental car?
+A: Many roads bill by license plate, and the rental company may add a daily fee. Read [how rental car tolls work](/blog/rental-car-tolls-guide) before you drive.
+Q: Can I rent a car in Miami and drop it in Key West?
+A: Often, with a one-way fee. Compare it with the cost of driving back.
+Q: Do I need a car in South Beach?
+A: Usually not. Parking is limited, so collect the car on the day you leave for the Keys or Everglades. See our [Miami car rental guide](/blog/renting-a-car-in-miami).
+@@car-rentals/new-york
+Q: Is it worth renting a car in New York City?
+A: Only if you are leaving the city. Within it, parking, tolls and traffic make the subway a better choice.
+Q: Where is the cheapest place to rent a car in New York?
+A: Compare neighborhood branches in Brooklyn and Queens, suburban rail stations and Newark. Check weekend opening hours. More in our [New York car rental guide](/blog/renting-a-car-in-new-york-city).
+Q: Can you rent a car in New York at 18?
+A: New York requires rental companies to serve younger drivers, usually with a large daily surcharge. Ask for the exact amount.
+Q: Do rental cars pay the Manhattan congestion toll?
+A: Yes, when you drive into the zone at or below 60th Street. The rental company may add its own handling fee.
+@@car-rentals/los-angeles
+Q: Where is the LAX car rental center?
+A: At 5251 W. 98th Street. Not every company has moved there, so check the address on your confirmation.
+Q: Is there a train from LAX to the rental cars?
+A: Not yet for passengers, as of December 2026. Use the shuttles and allow extra time. Our [LAX car rental guide](/blog/renting-a-car-in-los-angeles) explains the delay.
+Q: Do I need a car in Los Angeles?
+A: You will want one for Malibu, Pasadena or several areas in a day. You may not need it every day if you stay near a rail line.
+Q: Is SUV rental in Los Angeles a good idea?
+A: Only if your group or bags need it. A smaller car uses less fuel and is easier to park.
+@@car-rentals/san-diego
+Q: Where do I collect a rental car at San Diego airport?
+A: At the shared rental car center beside the airport, a few minutes away by free bus.
+Q: Can I drive a San Diego rental car into Mexico?
+A: Many companies prohibit it. Others need written permission and Mexican insurance. Read [the border guide](/blog/rental-car-canada-mexico) first.
+Q: Do I need a rental car in San Diego?
+A: Not for Downtown, Little Italy or Old Town. You will want one for La Jolla, the Safari Park and North County. See our [San Diego car rental guide](/blog/renting-a-car-in-san-diego).
+Q: How can I save on a California car rental?
+A: Choose the smallest car that fits, since fuel is expensive, and refill it yourself before you return it.
+@@car-rentals/chicago
+Q: Is it better to rent a car at O'Hare or Midway?
+A: Midway is smaller and often faster. O'Hare has more companies and cars. Compare the totals for your dates.
+Q: How do I pay Illinois tolls in a rental car?
+A: The tollway takes no cash. Ask the counter about its transponder fee, or find out how to pay online by plate.
+Q: Do I need a car in Chicago?
+A: Not for the Loop. Rent one for the Indiana Dunes, Starved Rock or Lake Geneva. See our [Chicago car rental guide](/blog/renting-a-car-in-chicago).
+Q: Can I find cheaper car rental outside the airport?
+A: Often. Neighborhood branches avoid airport fees, though they close earlier and may not open on Sunday.
+@@car-rentals/nashville
+Q: Are rental cars at Nashville airport within walking distance?
+A: Yes, counters and cars are within walking distance of the terminal.
+Q: Do I need a rental car in Nashville?
+A: Not for Broadway. Rent one for Franklin, the Natchez Trace or a distillery visit, with a driver who is not tasting. More in our [Nashville car rental guide](/blog/renting-a-car-in-nashville).
+Q: How can I get cheap car rental in Nashville?
+A: Spend the first days Downtown without a car, then collect one from a city branch. You skip airport fees and hotel parking.
+Q: Can I rent a car in Nashville for one day?
+A: Yes. Check the branch hours at both ends, especially at weekends. Read our [one-day rental tips](/blog/one-day-car-rental).
+@@car-rentals/denver
+Q: Do I need an SUV or four-wheel drive in Denver?
+A: Not in summer on paved roads. In winter, suitable tires and four-wheel drive are worth it for the mountains.
+Q: Do Denver rental cars have snow tires?
+A: Many have all-season tires. Colorado's traction law can apply on I-70, so ask what is fitted. See the [winter rental guide](/blog/winter-rental-car-driving).
+Q: How long does pickup take at Denver airport?
+A: Allow 30 to 45 minutes, because the lots are reached by company shuttle. Ski weekends take longer.
+Q: Are there tolls near Denver airport?
+A: Yes, E-470 is cashless. Set your navigation to avoid tolls if you do not want rental company fees. More in our [Denver car rental guide](/blog/renting-a-car-in-denver).
+@@car-rentals/phoenix
+Q: How do I get to the Phoenix airport rental car center?
+A: Take the free PHX Sky Train from the terminals.
+Q: When is car rental in Phoenix most expensive?
+A: Usually during spring training in February and March. Book a pay-later rate early, then check the price again.
+Q: How far is Sedona from Phoenix by car?
+A: About two hours. The Grand Canyon South Rim is about three and a half. See our [Phoenix car rental guide](/blog/renting-a-car-in-phoenix).
+Q: Can I take a rental car on Sedona's dirt roads?
+A: Most contracts forbid unpaved roads. Book a guided jeep tour instead.
+@@car-rentals/honolulu
+Q: Should I rent a car in Waikiki or at Honolulu airport?
+A: Waikiki branches suit a one-day rental. The airport has more cars and suits longer ones.
+Q: How many days do I need a rental car on Oahu?
+A: One or two is enough for many visitors, and it saves on hotel parking. Our [Honolulu car rental guide](/blog/renting-a-car-in-honolulu) has a one-day route.
+Q: Do I need a jeep in Oahu?
+A: No. The main roads are paved, and contracts usually forbid beaches and unpaved roads.
+Q: Is it safe to leave things in a rental car in Hawaii?
+A: No. Break-ins happen at beaches and trailheads, so leave the car empty.
+@@car-rentals/atlanta
+Q: How do I get to the Atlanta airport rental car center?
+A: Take the free ATL SkyTrain from the domestic terminal. International arrivals need a shuttle first.
+Q: Can rental cars use Peach Pass lanes?
+A: Only with a valid transponder. Without one, stay in the regular lanes.
+Q: Do I need a rental car in Atlanta?
+A: Not if you stay in Midtown, Downtown or Buckhead near MARTA. Rent one for the North Georgia mountains. See our [Atlanta car rental guide](/blog/renting-a-car-in-atlanta).
+Q: Is it cheaper to rent a car away from Atlanta airport?
+A: Sometimes, because city branches avoid airport fees. Read [airport or off-airport](/blog/airport-vs-off-airport-car-rental) before you choose.

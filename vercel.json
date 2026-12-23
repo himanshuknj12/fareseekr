@@ -1,0 +1,75 @@
+{
+ "framework": null,
+ "installCommand": "echo no dependencies",
+ "buildCommand": "node build.mjs",
+ "outputDirectory": "dist",
+ "cleanUrls": true,
+ "trailingSlash": false,
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  }
+ ],
+ "redirects": [
+  {
+   "source": "/stays",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/deals",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/home",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/feed",
+   "destination": "/blog",
+   "permanent": true
+  },
+  {
+   "source": "/wp-admin/:p*",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/wp-login.php",
+   "destination": "/",
+   "permanent": true
+  },
+  {
+   "source": "/author/:p*",
+   "destination": "/about-us",
+   "permanent": true
+  },
+  {
+   "source": "/category/:p*",
+   "destination": "/blog",
+   "permanent": true
+  },
+  {
+   "source": "/sitemap_index.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  },
+  {
+   "source": "/wp-sitemap.xml",
+   "destination": "/sitemap.xml",
+   "permanent": true
+  }
+ ]
+}

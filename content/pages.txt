@@ -1,0 +1,187 @@
+@@about-us
+T: About FareSeekr
+D: FareSeekr is an independent travel booking assistance service for hotels and rental cars. See what we do, how we earn money and who runs the site.
+FareSeekr is an independent travel booking assistance platform. We do not provide hotel, car rental or travel services directly. We help you compare options and connect with third-party travel providers.
+## What we do
+- Compare hotel options from multiple providers, with the full stay price where the supplier lists it.
+- Help you understand prices, policies and choices.
+- Connect you with third-party providers who complete the booking.
+## Our role
+FareSeekr acts solely as an intermediary. All bookings are fulfilled by independent third-party providers. We do not own, operate or control any hotels, rental cars, travel services or inventory.
+## Fees
+FareSeekr may charge a service or assistance fee. We disclose it before you confirm. See our [refund policy](/refund-returns-policy).
+## Who runs FareSeekr
+FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India.
+@@contact-us
+T: Contact FareSeekr
+D: Call or email FareSeekr for help comparing hotels and rental cars, or with a booking you made through us.
+## Phone
+Call [{{phone}}](tel:{{tel}}). An agent can compare options, explain the full price and help with a booking you made through us.
+## Email
+[support@fareseekr.com](mailto:support@fareseekr.com)
+## Mailing address
+ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India
+## Before you call
+Have your dates, destination, number of travelers and any booking number ready. We will never ask for a one-time code from your bank.
+FareSeekr is an independent service. If you need the front desk of a hotel or a rental company's own roadside help, please contact that company directly.
+@@fareseekr-faqs
+T: FareSeekr FAQs
+D: Answers about booking with FareSeekr: prices, service fees, phone bookings, cancellations and who provides your hotel or rental car.
+Q: Is FareSeekr a hotel or car rental company?
+A: No. We are an independent travel booking assistance platform. Third-party providers fulfil every booking.
+Q: Can I book a hotel by phone?
+A: Yes. Call {{phone}}. Ask the agent for the full total, any service fee and the cancellation terms before you pay.
+Q: Do you charge a fee?
+A: We may charge a service or assistance fee. It is disclosed before you confirm, and it is non-refundable once the booking is confirmed.
+Q: Can prices change?
+A: Yes. Providers set prices and availability, and both can change until a booking is confirmed.
+Q: How do I cancel?
+A: Contact us by phone or email. We send the request to the provider, whose policy decides whether you receive a refund.
+Q: Do you help with last-minute bookings?
+A: Yes, when providers have rooms available for your dates.
+@@refund-returns-policy
+T: Cancellation and refunds policy
+D: How cancellations and refunds work for bookings made with FareSeekr, including service fees, provider rules and timelines.
+FareSeekr is an independent travel booking assistance platform. We do not provide hotel or travel services directly. All bookings are fulfilled by third-party providers, and cancellation and refund policies are governed by the respective provider's terms.
+## 1. Nature of cancellations
+- All cancellation requests are subject to the terms and conditions of the third-party hotel or travel provider.
+- FareSeekr does not control cancellation approvals but assists in coordinating requests on your behalf.
+## 2. Cancellation requests
+- Cancellation requests must be submitted through our customer support team via phone or email.
+- Upon receiving your request, we will initiate the cancellation process with the respective provider.
+- You will receive an acknowledgment email confirming that your request has been submitted. This does not guarantee cancellation or refund approval.
+## 3. Refund eligibility
+Refunds may be considered only if:
+- The booking terms of the third-party provider allow cancellations and refunds
+- The request is submitted within the provider's allowed timeframe
+- The booking is not classified as a "no-show"
+- The provider approves the refund or provides applicable waivers
+## 4. Service fees
+- Service or assistance fees charged by FareSeekr for booking support are non-refundable once the booking is confirmed.
+- Additional post-booking service fees may apply for handling cancellations or refund requests, where permitted.
+## 5. Refund processing
+- Refunds are processed by the respective third-party provider as per their policies.
+- FareSeekr does not control refund timelines or approval decisions.
+- Once approved by the provider, it may take additional time for the amount to reflect in your original payment method.
+## 6. Processing timeline
+- Refund timelines vary depending on the provider and payment method used.
+- In many cases, the complete process may take up to 60–90 days from the date of request submission.
+## 7. Supplier charges and penalties
+- Third-party providers may apply cancellation penalties or charges as per their policies.
+- Any applicable deductions will be communicated once the provider processes the refund.
+## 8. Role of FareSeekr
+FareSeekr acts solely as a facilitator. While we assist in submitting and following up on cancellation and refund requests, the final decision rests with the third-party provider.
+## 9. Non-refundable situations
+Refunds are generally not applicable in cases such as:
+- No-shows
+- Non-refundable bookings as per provider policy
+- Late cancellation requests beyond allowed timelines
+## 10. Special note
+If a refund is not approved by the provider, FareSeekr may, at its discretion, refund any applicable post-booking service fees related to the assistance provided. Original booking service fees remain non-refundable.
+For assistance, please contact our support team at [support@fareseekr.com](mailto:support@fareseekr.com).
+@@terms-conditions
+T: Terms and conditions
+D: The terms that apply when you use FareSeekr's website and travel booking assistance services.
+Welcome to FareSeekr ("FareSeekr", "we", "our", "us"). By accessing or using our website and services, you agree to comply with the following Terms & Conditions.
+## 1. Nature of our services
+FareSeekr is an independent travel booking assistance platform. We do not own, operate, or provide hotel or travel services directly.
+Our role is to:
+- Assist customers in comparing travel and hotel options
+- Connect users with trusted third-party travel service providers
+- Provide guidance and support during the booking process
+All bookings are fulfilled directly by third-party providers.
+## 2. Third-party service providers
+When you proceed with a booking, you enter into an agreement directly with the selected hotel or travel provider. The booking is subject to the provider's terms, including:
+- Pricing and availability
+- Cancellation and refund policies
+- Check-in/check-out requirements
+- Additional fees and taxes
+FareSeekr does not control or guarantee the services provided by third-party partners.
+## 3. Booking assistance and user consent
+By submitting your details on our website:
+- You agree to be contacted by our booking specialists
+- Our team may assist you in comparing options and completing bookings with third-party providers
+Providing accurate information is your responsibility to ensure successful booking assistance.
+## 4. Pricing and payments
+- Prices, availability, and additional charges are determined by third-party providers and may vary
+- Payments may be made either directly to the provider or facilitated through FareSeekr as a service
+- FareSeekr may charge a service or assistance fee, which will be disclosed before confirmation
+## 5. Cancellations and refunds
+- Cancellation and refund policies are governed by the respective third-party provider
+- Some bookings may be non-refundable or subject to charges
+- FareSeekr will assist in coordinating requests, but final decisions rest with the provider
+## 6. Changes and modifications
+- Changes to bookings are subject to provider policies and availability
+- Additional charges may apply
+- FareSeekr may charge service fees for handling modifications
+## 7. Travel documentation
+Users are responsible for carrying valid identification and required documents at the time of check-in. FareSeekr is not responsible for issues arising due to insufficient documentation.
+## 8. Privacy and security
+We are committed to protecting your personal information. Please refer to our [Privacy Policy](/privacy-policy) for details on how your data is collected and used.
+## 9. Limitation of liability
+FareSeekr acts solely as an intermediary. We are not liable for:
+- Service quality, availability, or performance of third-party providers
+- Any losses, damages, or disputes arising during your travel or stay
+## 10. Contact information
+Email: [support@fareseekr.com](mailto:support@fareseekr.com)
+Mailing address: ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India
+By using FareSeekr, you acknowledge and agree to these Terms & Conditions.
+@@privacy-policy
+T: Privacy policy
+D: What personal information FareSeekr collects, how we use and share it, and how to contact us about your data.
+At FareSeekr and its affiliated entities (collectively referred to as "FareSeekr", "we", "us", or "our"), we value and respect your trust. This Privacy Policy explains what information we collect, how we collect it, and how we use and share that information when you use our website or interact with our services.
+FareSeekr is an independent travel booking assistance platform. We do not provide hotel or travel services directly. By providing your Personal Information online or by phone to our team, you consent to the practices described in this Privacy Policy.
+## 1. What information we collect
+"Personal Information" refers to information that identifies you as an individual, including:
+- Name and date of birth
+- Postal address
+- Telephone number
+- Email address
+- Payment-related details (if applicable for assistance purposes)
+- Travel preferences (destinations, dates, requirements)
+- Any additional information you provide to help us assist with your booking
+If you provide information about other individuals, you confirm that you have the authority to share such information and allow us to use it as described.
+## 2. How we collect your information
+We and our service providers may collect your information in the following ways:
+- Through our website: when you submit a request, fill out forms, or interact with our services.
+- Offline: when you contact our support team via phone, email, or other communication channels.
+- From third-party sources: including partners, service providers, or publicly available sources, as permitted by law.
+## 3. How we use your information
+- To assist you in comparing travel options and connecting you with third-party providers
+- To communicate with you regarding your request or booking assistance
+- To provide customer support and respond to inquiries
+- To send administrative updates (policies, service changes, etc.)
+- To improve our website, services, and user experience
+- To analyze trends, prevent fraud, and enhance security
+- To comply with legal and regulatory requirements
+## 4. How we share your information
+To provide our services, we may share your information with:
+- Third-party travel providers: hotels, agencies, or suppliers to facilitate your booking.
+- Service providers: companies assisting with hosting, analytics, customer support, communication, and IT services.
+- Business partners: partners who help us provide or promote our services.
+- Legal authorities: when required by law or to protect our rights and operations.
+Third-party providers operate independently, and we do not control their privacy practices. We encourage you to review their policies.
+## 5. Special business situations
+In the event of a merger, acquisition, restructuring, or sale of assets, your information may be transferred as part of the business operations.
+## 6. Cookies and tracking technologies
+We use cookies and similar technologies to improve website functionality, analyze user behavior and personalize your experience. You may control cookie preferences through your browser settings.
+## 7. Data security
+We implement appropriate technical and organizational measures to protect your personal information. However, no system is completely secure, and we cannot guarantee absolute security.
+## 8. Data retention
+We retain your information only as long as necessary to provide services, comply with legal obligations, resolve disputes and enforce agreements.
+## 9. Your rights
+Depending on applicable laws, you may have the right to:
+- Access your personal information
+- Request correction or deletion
+- Withdraw consent
+- Opt out of marketing communications
+You can contact us to exercise these rights.
+## 10. Third-party links
+Our website may contain links to third-party websites. We are not responsible for their content or privacy practices.
+## 11. Children's privacy
+Our services are intended for individuals aged 18 and above. We do not knowingly collect information from minors.
+## 12. Updates to this policy
+We may update this Privacy Policy from time to time. Continued use of our website indicates your acceptance of any changes.
+## 13. Contact information
+Email: [support@fareseekr.com](mailto:support@fareseekr.com)
+Mailing address: ThirstyCamel Tours and Travel Private Limited, D-24, 1st Floor, Om Vihar, Uttam Nagar, New Delhi 110059, India
