@@ -68,8 +68,9 @@ if (!preview) {
     fs.writeFileSync(out + '/_headers', '/*\n' + v.headers[0].headers.map(h => `  ${h.key}: ${h.value}`).join('\n') + '\n\nhttps://:worker.:account.workers.dev/*\n  X-Robots-Tag: noindex\n'); // test address stays out of Google
   }
   // IndexNow tells Bing and other search engines about new and changed pages. The key is public by design.
-  const key = 'f3ecd33682a4da5abdc9aa2910e87ea9'; fs.writeFileSync(`${out}/${key}.txt`, key);
-  if (cf && env.WORKERS_CI) await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: new URL(site).host, key, keyLocation: `${site}/${key}.txt`, urlList: urls.map(u => u[0]) }), signal: AbortSignal.timeout(15000) }).then(r => console.log('IndexNow', r.status), e => console.log('IndexNow skipped:', e.message));
+  const key = 'a88a68c085b2bfcbb0554b1b352b7e0e'; fs.writeFileSync(`${out}/${key}.txt`, key);
+  const live = cf && env.WORKERS_CI && await fetch(`${site}/${key}.txt`, { signal: AbortSignal.timeout(8000) }).then(async r => r.ok && (await r.text()).trim() === key, () => false); // a check before the file is live makes Bing reject the key
+  if (live) await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: new URL(site).host, key, keyLocation: `${site}/${key}.txt`, urlList: urls.map(u => u[0]) }), signal: AbortSignal.timeout(15000) }).then(r => console.log('IndexNow', r.status), e => console.log('IndexNow skipped:', e.message));
   fs.writeFileSync(out + '/robots.txt', `User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: ${site}/sitemap.xml\n`);
   fs.writeFileSync(out + '/sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + urls.map(([u, d]) => `<url><loc>${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`).join('') + '</urlset>');
 }
