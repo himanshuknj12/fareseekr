@@ -1,8 +1,7 @@
 // Cloudflare entry point. Ordinary pages are served as free static files; only the paths in run_worker_first reach this code.
-import places from './api/places.js';
 import hotels from './api/hotels.js';
 import hotel from './api/hotel.js';
-const API = { '/api/places': places, '/api/hotels': hotels, '/api/hotel': hotel };
+const API = { '/api/hotels': hotels, '/api/hotel': hotel };
 const json = (b, s = 200, h = {}) => new Response(JSON.stringify(b), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'x-content-type-options': 'nosniff', ...h } });
 
 export default {

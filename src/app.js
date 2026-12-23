@@ -28,7 +28,7 @@ let sug=[],at=-1,timer;
 const showSug=()=>{$('sug').innerHTML=sug.map((s,i)=>`<li role="option" id="s${i}" aria-selected="${i==at}">${esc(s.name)}${s.sub?` <small>${esc(s.sub)}</small>`:''}</li>`).join('');$('sug').hidden=!sug.length;$('place').setAttribute('aria-expanded',!!sug.length);at>=0?$('place').setAttribute('aria-activedescendant','s'+at):$('place').removeAttribute('aria-activedescendant')};
 const pick=i=>{place=sug[i];$('place').value=place.name;sug=[];at=-1;showSug()};
 $('place').oninput=()=>{place=null;at=-1;const q=$('place').value.trim().toLowerCase();sug=q?PLACES.filter(p=>(p[0]+', '+p[1]).toLowerCase().startsWith(q)||p[2].toLowerCase()==q).slice(0,6).map(p=>({name:p[0]+', '+p[1],sub:p[2],iata:p[2]})):[];showSug();clearTimeout(timer);
- if(!C.demo&&q.length>2&&sug.length<3)timer=setTimeout(async()=>{try{const r=await fetch('/api/places?q='+encodeURIComponent(q));if(r.ok&&$('place').value.trim().toLowerCase()==q){sug=[...sug,...await r.json()].slice(0,7);showSug()}}catch{}},300)};
+ if(!C.demo&&q.length>1&&sug.length<6)timer=setTimeout(async()=>{try{const L=await loadCities();if($('place').value.trim().toLowerCase()!=q)return;const k=plain(q);sug=[...sug,...L.filter(c=>plain(c.name).startsWith(k)&&!sug.some(s=>s.name==c.name)).slice(0,7-sug.length)];showSug()}catch{}},120)};
 $('place').onkeydown=e=>{if(!sug.length)return;if(e.key=='ArrowDown'||e.key=='ArrowUp'){e.preventDefault();at=(at+(e.key=='ArrowDown'?1:-1)+sug.length)%sug.length;showSug()}else if(e.key=='Enter'){e.preventDefault();pick(Math.max(at,0))}else if(e.key=='Escape'){sug=[];showSug()}};
 $('sug').onpointerdown=e=>{const li=e.target.closest('li');if(li){e.preventDefault();pick(+li.id.slice(1))}};
 $('place').onblur=()=>{sug=[];showSug()};
@@ -47,7 +47,7 @@ async function search(scroll){
  if(!q||!a||!b||b<=a){$('err').textContent=!q?'Enter a city or airport.':'Choose an end date after the start date.';return}
  if(!place){const m=PLACES.find(p=>(p[0]+', '+p[1]).toLowerCase()==q.toLowerCase()||p[2].toLowerCase()==q.toLowerCase());if(m)place={name:m[0]+', '+m[1],iata:m[2]}}
  const nights=Math.round((day(b)-day(a))/864e5),ages=$('ages').value;
- trip={place:place?.name||q,placeId:place?.id,iata:place?.iata||'',a,b,nights,rooms:+$('rooms').value,adults:+$('adults').value,ages};
+ trip={place:place?.name||q,iata:place?.iata||'',a,b,nights,rooms:+$('rooms').value,adults:+$('adults').value,ages};
  try{sessionStorage.setItem(KEY,JSON.stringify({...Object.fromEntries(IDS.map(i=>[i,$(i).value])),p:place}))}catch{}
  const R=$('results'),me=++run;R.hidden=false;cmp.clear();tray();track('search',{search_term:trip.place,type:tab});
  if(tab=='cars'){cars()}else{
@@ -55,7 +55,7 @@ async function search(scroll){
   R.innerHTML='<p class="empty">Checking rates for your dates…</p>';
   try{
    if(C.demo)list=sample(trip.place,nights,trip.rooms);
-   else{const p=new URLSearchParams({place:trip.place,checkin:a,checkout:b,rooms:trip.rooms,adults:trip.adults,ages});if(trip.placeId)p.set('placeId',trip.placeId);const r=await fetch('/api/hotels?'+p),j=await r.json();if(me!=run)return;if(!r.ok)throw Error(j.error);list=j.hotels;trip.placeId=j.placeId;trip.occ=j.occupancies}
+   else{const at=spot(await loadCities().catch(()=>{throw Error('City list did not load. Please try again.')}),trip.place);if(me!=run)return;if(!at)throw Error('We could not find that US city. Try the city and state, such as Austin, TX.');const p=new URLSearchParams({place:at.name,lat:at.lat,lng:at.lng,r:at.r,checkin:a,checkout:b,rooms:trip.rooms,adults:trip.adults,ages});const r=await fetch('/api/hotels?'+p),j=await r.json();if(me!=run)return;if(!r.ok)throw Error(j.error);list=j.hotels;trip.occ=j.occupancies}
    max=Math.ceil(Math.max(0,...list.map(night)));F.stars.clear();F.rate=0;F.free=F.meal=false;hotels()
   }catch(e){if(me!=run)return;R.innerHTML=`<div class="empty"><h3>${esc(e.message||'Rates did not load.')}</h3><a class="btn" href="tel:${tel}" data-call="error">Call ${esc(C.phone)}</a></div>`}
  }
@@ -96,7 +96,7 @@ const head=(t,s='')=>`<div class="dt"><div><h2 id="dh">${t}</h2>${s}</div><butto
 function compare(){const L=[...cmp].map(i=>list.find(h=>h.id==i)),row=(t,f)=>`<tr><th>${t}</th>${L.map(h=>`<td>${f(h,best(h)||h.offers[0])}</td>`).join('')}</tr>`;
  open(head('Compare hotels')+`<div class="scroll"><table>${row('Hotel',h=>`<b>${esc(h.name)}</b>`)}${row('Total',(h,o)=>`<b>${usd(o.total)}</b>`)}${row('Per night',(h,o)=>usd(o.total/trip.nights/trip.rooms))}${row('Rating',h=>h.rating?h.rating.toFixed(1):'Not rated')}${row('Class',h=>h.stars?h.stars+' stars':'Not listed')}${row('Cancel',(h,o)=>o.refundable?'Free':'Non-refundable')}${row('Meals',(h,o)=>esc(o.board||'Not listed'))}${row('Taxes',(h,o)=>taxes(o))}${row('',h=>`<button class="btn" data-open="${esc(h.id)}">View rooms</button>`)}</table></div>`);
  $('dlg').querySelector('table').onclick=e=>{const b=e.target.closest('[data-open]');if(b)detail(b.dataset.open)}}
-const wl=h=>{if(!C.wl||C.demo)return'';const p=new URLSearchParams({placeId:trip.placeId||'',checkin:trip.a,checkout:trip.b,occupancies:btoa(JSON.stringify((trip.occ||[]).map(o=>({adults:o.adults,children:o.children||[]}))))});return`${C.wl.replace(/\/$/,'')}/hotels/${encodeURIComponent(h.id)}?${p}`};
+const wl=h=>{if(!C.wl||C.demo)return'';const p=new URLSearchParams({checkin:trip.a,checkout:trip.b,occupancies:btoa(JSON.stringify((trip.occ||[]).map(o=>({adults:o.adults,children:o.children||[]}))))});return`${C.wl.replace(/\/$/,'')}/hotels/${encodeURIComponent(h.id)}?${p}`};
 async function detail(id){const h=list.find(x=>x.id==id),w=wl(h);track('view_item',{item_id:id,value:h.offers[0].total,currency:'USD'});
  open(head(esc(h.name),`<p>${facts(h)}</p>`)+`<div id="more"></div>${h.offers.map(o=>`<div class="offer"><div><h3>${esc(o.room)}</h3><div class="tags">${terms(o)}</div></div><div><b>${usd(o.total)}</b><p>${trip.nights} night${trip.nights>1?'s':''}, ${trip.rooms} room${trip.rooms>1?'s':''}</p><p>${taxes(o)}</p></div></div>`).join('')}<div class="act">${url(w)?`<a class="btn" href="${esc(w)}" data-book="hotel">Book online</a>`:''}<a class="btn bl" href="tel:${tel}" data-call="hotel">Call to book: ${esc(C.phone)}</a></div><p>Prices can change until a booking is confirmed. The agent or checkout page will show the final total before you pay.</p>`);
  if(C.demo)return;try{const r=await fetch('/api/hotel?id='+encodeURIComponent(id));if(!r.ok||!$('more'))return;const d=await r.json();$('more').innerHTML=`<div class="ph">${d.photos.filter(url).map(p=>`<img loading="lazy" alt="" src="${url(p)}">`).join('')}</div><p>${esc(d.about)}</p>${d.facilities.length?`<p><b>Facilities:</b> ${d.facilities.map(esc).join(', ')}</p>`:''}${d.notes?`<p><b>Good to know:</b> ${esc(d.notes)}</p>`:''}`}catch{}}

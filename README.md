@@ -23,3 +23,6 @@ Until then the car page helps people choose a class and call. It never shows inv
 ## Commands
 `npm run build` builds `dist/`. `npm test` checks price totals and the search endpoint.
 Not yet tested against the live supplier: the API code follows the published docs and was tested with mocked replies.
+
+## Keeping the hotel API free
+Only call Nuitee's rates and hotel-data endpoints. Its Places ($0.01) and Price index ($0.05) endpoints are billed per request, so city search uses `src/cities.json` (GeoNames, CC BY 4.0) instead.

@@ -9,7 +9,7 @@ const site = (env.SITE_URL || 'https://fareseekr.com').replace(/\/$/, ''), phone
 const cfg = { demo, test, phone, wl: env.WHITELABEL_URL || '', car: env.CAR_PARTNER_URL || '', gtag: env.GTAG_ID || '', callConv: env.CALL_CONVERSION || '', bookConv: env.BOOK_CONVERSION || '' };
 const POSTED = '2026-12-23';
 fs.rmSync(out, { recursive: true, force: true }); fs.mkdirSync(out);
-for (const f of ['app.css', 'app.js', 'places.js', 'track.js', 'reservations.js']) fs.copyFileSync('src/' + f, `${out}/${f}`);
+for (const f of ['app.css', 'app.js', 'places.js', 'track.js', 'reservations.js', 'cities.json']) fs.copyFileSync('src/' + f, `${out}/${f}`);
 if (!cf) fs.writeFileSync(out + '/config.js', 'window.CFG=' + JSON.stringify(cfg) + ';\n');
 const read = f => fs.readFileSync('src/' + f, 'utf8'), home = read('index.html'), page = read('page.html'), footer = read('footer.html');
 const slug = s => s.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');

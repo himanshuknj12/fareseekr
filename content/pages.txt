@@ -208,6 +208,8 @@ We may earn a commission from a supplier when you book. We may also charge a ser
 The supplier's rules decide whether a booking can be changed, canceled or refunded. We can send your request and follow it up, but we cannot guarantee the result.
 ## Travel guides
 Our articles are general information, not legal, insurance or financial advice. Rules and fees change, so confirm them with the company involved.
+## Data credits
+City locations come from [GeoNames](https://www.geonames.org), used under the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
 ## Who operates this website
 FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited. The registered address is in our [terms and conditions](/terms-conditions).
 @@reservations
