@@ -1,3 +1,4 @@
+import { honest } from './_fees.js';
 
 export async function lite(path, body, tries = 3) {
   const r = await fetch((process.env.LITEAPI_BASE || 'https://api.liteapi.travel/v3.0') + path, {
@@ -61,12 +62,12 @@ export function offer(rt) {
 // The supplier can list one room twice with the same terms; keep the cheapest.
 const unique = () => { const seen = new Set(); return o => { const k = [o.room.trim().toLowerCase(), o.board.toLowerCase(), o.refundable].join('|'); return !seen.has(k) && seen.add(k); }; };
 
-export function merge(rates, statics) {
+export function merge(rates, statics, { nights = 1, rooms = 1 } = {}) {
   const info = new Map();
   for (const h of [...(statics || []), ...(rates.hotels || [])]) info.set(h.id, { ...info.get(h.id), ...h });
   return (rates.data || []).map(d => {
     const h = info.get(d.hotelId); if (!h?.name) return null;
-    const offers = (d.roomTypes || []).map(offer).filter(Boolean).sort((a, b) => a.total - b.total).filter(unique()).slice(0, 6);
+    const offers = honest(d.hotelId, (d.roomTypes || []).map(offer).filter(Boolean), nights, rooms).sort((a, b) => a.total - b.total).filter(unique()).slice(0, 6);
     if (!offers.length) return null;
     return { id: d.hotelId, name: h.name, addr: h.address || '', photo: h.main_photo || h.thumbnail || '',
       stars: Number(h.stars ?? h.starRating) || 0, rating: Number(h.rating) || 0, reviews: Number(h.reviewCount) || 0, offers };

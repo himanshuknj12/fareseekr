@@ -26,3 +26,6 @@ Not yet tested against the live supplier: the API code follows the published doc
 
 ## Keeping the hotel API free
 Only call Nuitee's rates and hotel-data endpoints. Its Places ($0.01) and Price index ($0.05) endpoints are billed per request, so city search uses `src/cities.json` (GeoNames, CC BY 4.0) instead.
+
+## Missing hotel fees
+`api/_fees.js` hides rates that leave out a mandatory hotel fee. Rescan the city pages every few months: any hotel whose `/api/hotel` answer has `fees` text while its cheapest offer lists under $8 a night belongs in that list.
