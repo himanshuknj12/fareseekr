@@ -19,6 +19,7 @@ const fill = (t, v) => { for (const k in v) t = t.replaceAll(`{{${k}}}`, () => v
 function write(path, tpl, v, { index = true, ld = [], type = 'website', date } = {}) {
   const url = site + path, show = index && !demo;
   const head = (show ? '' : '<meta name="robots" content="noindex,follow">') + (preview ? '' : `<link rel="canonical" href="${url}">`)
+    + (path === '/' && !preview ? `<meta name="google-site-verification" content="${env.GOOGLE_VERIFY || '-7gZ7ANXYvwodRcPfO9kIyJafWGTgnMEoM7jxvi5dzE'}">` : '')
     + `<meta property="og:type" content="${type}"><meta property="og:site_name" content="FareSeekr"><meta property="og:title" content="${v.title}"><meta property="og:description" content="${v.desc}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary">`
     + (ld.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>` : '');
   const html = fill(fill(tpl, { footer, ...v, head }), { base: preview ? '' : '/', phone, tel });
