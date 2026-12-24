@@ -12,6 +12,10 @@ FareSeekr acts solely as an intermediary. All bookings are fulfilled by independ
 We charge a [service fee](/service-fees) on each hotel booking. It is included in every hotel total on this site. We may also earn a commission from a supplier when you book. For rental cars, we tell you about any fee before you pay. See our [refund policy](/refund-returns-policy).
 ## Who runs FareSeekr
 FareSeekr is operated by ThirstyCamel Tours and Travel Private Limited. Its registered address is in our [terms and conditions](/terms-conditions).
+## How to check us before you book
+- Call [{{phone}}](tel:{{tel}}) and ask for the full price, our service fee and the cancellation rules before you give any payment details.
+- Pay by credit card where you can, so you can dispute a charge if something goes wrong. Our guide shows [how to avoid hotel booking scams](/blog/avoid-hotel-booking-scams).
+- After you book, contact the hotel or rental company directly to check that your reservation is on file.
 ## Who we are not
 We are not a hotel, a car rental company or an airline. We are not their customer service and we are not an official or authorized site for any of them, unless we clearly say so. Read our [disclaimer](/disclaimer).
 @@contact-us

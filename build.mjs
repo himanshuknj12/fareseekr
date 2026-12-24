@@ -24,7 +24,7 @@ function write(path, tpl, v, { index = true, ld = [], type = 'website', date } =
     + (path === '/' && !preview ? `<meta name="google-site-verification" content="${env.GOOGLE_VERIFY || '-7gZ7ANXYvwodRcPfO9kIyJafWGTgnMEoM7jxvi5dzE'}"><meta name="msvalidate.01" content="9363BDA85BF154374ED34D0C46FDFCF1">` : '')
     + `<meta property="og:type" content="${type}"><meta property="og:site_name" content="FareSeekr"><meta property="og:title" content="${v.title}"><meta property="og:description" content="${v.desc}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary">`
     + (ld.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>` : '');
-  const html = fill(fill(tpl, { footer, ...v, head }), { base: preview ? '' : '/', phone, tel });
+  const html = fill(fill(tpl, { footer, ...v, head }), { base: preview ? '' : '/', phone, tel, year: new Date().getUTCFullYear() });
   const dir = out + path; fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(dir + '/index.html', html);
   if (show) urls.push([url, date]);
 }
@@ -61,7 +61,7 @@ if (!preview) {
   const group = (id, h, f) => `<section class="band bl" id="${id}"><h2>${h}</h2><div class="posts">${posts.filter(f).map(card).join('')}</div></section>`;
   write('/blog', page, { title: 'Hotel and car rental guides | FareSeekr blog', desc: `${posts.length} practical guides to US hotels and rental cars: where to stay, what fees mean, insurance, tolls, age rules and how to pay less.`, body: `<div class="bh"><div class="band"><h1>Hotel and rental car guides</h1><p>${posts.length} short, practical guides to choosing where to stay, understanding the fees and renting the right car in the US.</p></div></div>` + group('hotels', 'Hotel advice', p => p.type === 'H' && !p.city) + group('stay', 'Where to stay, city by city', p => p.type === 'H' && p.city) + group('cars', 'Rental car advice', p => p.type === 'C' && !p.city) + group('car-cities', 'Renting a car, city by city', p => p.type === 'C' && p.city) }, { date: POSTED, ld: [org, crumbs([['Home', '/'], ['Blog', '/blog']])] });
   const lost = fill(page, { title: 'Page not found | FareSeekr', desc: 'This page does not exist.', head: '<meta name="robots" content="noindex"><link rel="icon" href="/favicon.ico">', body: '<div class="band post"><article><h1>We could not find that page</h1><p>It may have moved. Try a <a href="/#search">hotel or car search</a>, or read our <a href="/blog">travel guides</a>.</p></article></div>', footer });
-  fs.writeFileSync(out + '/404.html', fill(lost, { phone, tel }));
+  fs.writeFileSync(out + '/404.html', fill(lost, { phone, tel, year: new Date().getUTCFullYear() }));
   if (cf) {
     const v = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
     fs.writeFileSync(out + '/_redirects', v.redirects.flatMap(r => { const p = r.source.replace('/:p*', '/*'); return (/[*.]/.test(p) ? [p] : [p, p + '/']).map(x => `${x} ${r.destination} 301`); }).join('\n') + '\n');
