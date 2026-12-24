@@ -34,6 +34,9 @@ assert.equal(honest('lp1df47', [off(230, 156)], 3, 1).length, 1, 'Rio with its f
 assert.deepEqual(honest('x', [off(300, 0), off(400, 90)], 3, 1), [off(400, 90)]);
 assert.equal(honest('x', [off(300, 0), off(400, 10.5)], 3, 1).length, 2, 'small city taxes are fine');
 assert.equal(honest('x', [off(300, 0, true)], 3, 1).length, 0); assert.equal(honest('x', [off(60, 0)], 3, 1).length, 0);
+const named = (room, later) => ({ ...off(500, later), room });
+assert.equal(honest('x', [named('STUDIO 1 KING,40USD RSRT CHG-TUB', 0)], 2, 1).length, 0, 'a fee named in the room but missing from the rate');
+assert.equal(honest('x', [named('King, resort fee', 80)], 2, 1).length, 1); assert.equal(honest('x', [named('King, no resort fee', 0)], 2, 1).length, 1); assert.equal(honest('x', [named('Resort King', 0)], 2, 1).length, 1);
 let calls = 0; const good = globalThis.fetch;
 globalThis.fetch = async u => ++calls === 1 ? { ok: false, status: 429 } : good(u);
 assert.equal((await call({ lat: '25.79', lng: '-80.19', checkin: iso(9), checkout: iso(11) })).s, 200, 'a busy supplier is retried');

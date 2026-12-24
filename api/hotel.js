@@ -1,5 +1,5 @@
 import { lite, ready } from './_lib.js';
-const text = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const text = s => String(s || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&quot;/g, '"').replace(/&(?:apos|rsquo);/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const cut = (s, n) => s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, '') + '…';
 // Mandatory fees the hotel describes in its own text. Suppliers sometimes leave them out of the rate.
 const FEE = /\b(resort|destination|amenit(?:y|ies)|facilit(?:y|ies)|urban|hotel services?|property services?|mandatory|hospitality|daily service)\b[^.;]{0,40}\b(fee|charge|surcharge)s?\b/i;
