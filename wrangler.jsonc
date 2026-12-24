@@ -6,6 +6,8 @@
   // Keeps variables and secrets that were added in the Cloudflare dashboard
   "keep_vars": true,
   "vars": { "HOTEL_LIMIT": "110", "GTAG_ID": "G-49E04QNEZ7" },
+  // Search results saved for 15 days
+  "kv_namespaces": [{ "binding": "PRICES", "id": "9ac18cdae3ef419fbb9a7ce7c7681f37" }],
   "observability": { "enabled": true },
   "assets": {
     "directory": "./dist",

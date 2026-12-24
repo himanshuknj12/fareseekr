@@ -112,6 +112,7 @@ By submitting your details on our website:
 Providing accurate information is your responsibility to ensure successful booking assistance.
 ## 4. Pricing and payments
 - Prices, availability, and additional charges are determined by third-party providers and may vary
+- Search results may show prices saved for up to 15 days. The date we checked them appears with the results, and we confirm the current total with you before you pay
 - Payments may be made either directly to the provider or facilitated through FareSeekr as a service
 - FareSeekr charges a [service fee](/service-fees) on each hotel booking. It is included in the hotel totals shown on this website. Any fee for a rental car booking is disclosed before confirmation
 ## 5. Cancellations and refunds

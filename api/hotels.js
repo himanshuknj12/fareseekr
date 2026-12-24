@@ -13,7 +13,7 @@ export default async function (req, res) {
         currency: 'USD', guestNationality: 'US', maxRatesPerHotel: max < 150 ? 3 : 6, includeHotelData: true, limit: max, timeout: 10 }),
       lite('/data/hotels?limit=' + Math.round(max * 1.3) + `&latitude=${lat}&longitude=${lng}&radius=${radius}`).catch(() => ({ data: [] })) // stars and review counts only
     ]);
-    res.setHeader('Cache-Control', 's-maxage=300'); // repeat ad clicks on one search reuse one supplier call
+    res.setHeader('Cache-Control', 's-maxage=300'); // worker.js keeps results for 15 days; this line only matters on Vercel
     res.status(200).json({ nights: trip.nights, occupancies: trip.occupancies, hotels: merge(rates, stat.data, { nights: trip.nights, rooms: trip.occupancies.length }) });
   } catch (e) { console.error(e); res.status(502).json({ error: 'Live rates did not load. Try again, or call us.' }); }
 }

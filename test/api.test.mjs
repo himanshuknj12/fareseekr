@@ -37,4 +37,21 @@ assert.equal(honest('x', [off(300, 0, true)], 3, 1).length, 0); assert.equal(hon
 let calls = 0; const good = globalThis.fetch;
 globalThis.fetch = async u => ++calls === 1 ? { ok: false, status: 429 } : good(u);
 assert.equal((await call({ lat: '25.79', lng: '-80.19', checkin: iso(9), checkout: iso(11) })).s, 200, 'a busy supplier is retried');
+// ---------- 15-day store ----------
+const { keyFor, left, KEEP } = await import('../api/_store.js');
+const kq = { lat: '36.12', lng: '-115.17', r: '14', checkin: '2027-01-10', checkout: '2027-01-12', rooms: '1', adults: '2', ages: '7,3' };
+assert.equal(keyFor('/api/hotels', kq), keyFor('/api/hotels', { ...kq, ages: '3,7', place: 'x', utm: '1' }), 'same trip, same key');
+for (const [k, v] of [['adults', '3'], ['rooms', '2'], ['checkin', '2027-01-11'], ['ages', ''], ['lat', '40.75']]) assert.notEqual(keyFor('/api/hotels', kq), keyFor('/api/hotels', { ...kq, [k]: v }), k);
+assert.notEqual(keyFor('/api/hotels', kq, 'sand_x'), keyFor('/api/hotels', kq, 'prod_x'));
+const mem = new Map(), kv = { getWithMetadata: async k => mem.get(k) || { value: null, metadata: null }, put: async (k, value, o) => { assert.equal(o.expirationTtl, 1296000); mem.set(k, { value, metadata: o.metadata }); } };
+const near = new Map(); globalThis.caches = { default: { match: async r => near.get(r.url)?.clone(), put: async (r, x) => { near.set(r.url, x); } } };
+const worker = (await import('../worker.js')).default; let supplier = 0; const src = globalThis.fetch; globalThis.fetch = async (...a) => { supplier++; return src(...a); };
+const go = async (env = { LITEAPI_KEY: 'prod_x', PRICES: kv }, extra = '') => { const w = []; const r = await worker.fetch(new Request(`https://f.test/api/hotels?lat=36.12&lng=-115.17&r=14&checkin=${iso(9)}&checkout=${iso(11)}&rooms=1&adults=2${extra}`), env, { waitUntil: p => w.push(p) }); await Promise.all(w); return [r.status, r.headers.get('x-saved'), await r.json()]; };
+let g = await go(); assert.deepEqual(g.slice(0, 2), [200, 'new']); assert.ok(g[2].at && g[2].hotels.length); const used = supplier;
+g = await go(undefined, '&place=Las+Vegas'); assert.equal(g[1], 'near'); near.clear();
+g = await go(); assert.equal(g[1], 'store'); assert.equal(supplier, used, 'repeat searches never reach the supplier');
+near.clear(); for (const v of mem.values()) v.metadata.at = new Date(Date.now() - KEEP * 1000 - 5000).toISOString(); assert.equal((await go())[1], 'new', 'older than 15 days is refreshed');
+near.clear(); mem.clear(); assert.equal((await go({ LITEAPI_KEY: 'prod_x', PRICES: { ...kv, put: async () => { throw Error('limit'); } } }))[0], 200, 'a full store never breaks search');
+near.clear(); mem.clear(); globalThis.fetch = async () => ({ ok: true, status: 200, json: async () => ({ data: [] }) }); await go(); assert.equal(mem.size + near.size, 0, 'empty results are not saved');
+globalThis.fetch = async () => ({ ok: false, status: 500 }); const er = console.error; console.error = () => {}; assert.equal((await go())[0], 502); console.error = er; assert.equal(mem.size, 0, 'errors are not saved');
 console.log('all tests passed');
