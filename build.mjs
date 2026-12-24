@@ -15,7 +15,7 @@ if (!cf) fs.writeFileSync(out + '/config.js', 'window.CFG=' + JSON.stringify(cfg
 const read = f => fs.readFileSync('src/' + f, 'utf8'), home = read('index.html'), page = read('page.html'), footer = read('footer.html');
 const slug = s => s.toLowerCase().replace(/[^a-z]+/g, '-').replace(/^-|-$/g, '');
 const PLACES = globalThis.PLACES, LP = new Set(PLACES.filter(p => p[3]).map(p => p[0])), urls = [];
-const org = { '@type': 'TravelAgency', '@id': site + '/#org', name: 'FareSeekr', url: site + '/', telephone: phone, email: 'support@fareseekr.com', logo: site + '/icon-192.png', legalName: 'ThirstyCamel Tours and Travel Private Limited' };
+const org = { '@type': 'TravelAgency', '@id': site + '/#org', name: 'FareSeekr', url: site + '/', telephone: phone, email: 'support@fareseekr.com', logo: site + '/icon-192.png', legalName: 'ThirstyCamel Tours and Travel Private Limited', parentOrganization: { '@type': 'Organization', name: 'ThirstyCamel Tours and Travel Private Limited' } };
 const crumbs = list => ({ '@type': 'BreadcrumbList', itemListElement: list.map(([name, path], i) => ({ '@type': 'ListItem', position: i + 1, name, item: site + path })) });
 const fill = (t, v) => { for (const k in v) t = t.replaceAll(`{{${k}}}`, () => v[k]); return t; };
 function write(path, tpl, v, { index = true, ld = [], type = 'website', date } = {}) {
