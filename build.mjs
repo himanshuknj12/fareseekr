@@ -21,7 +21,7 @@ const fill = (t, v) => { for (const k in v) t = t.replaceAll(`{{${k}}}`, () => v
 function write(path, tpl, v, { index = true, ld = [], type = 'website', date } = {}) {
   const url = site + path, show = index && !demo;
   const head = (show ? '' : '<meta name="robots" content="noindex,follow">') + (preview ? '' : `<link rel="canonical" href="${url}"><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#1555b8">`)
-    + (path === '/' && !preview ? `<meta name="google-site-verification" content="${env.GOOGLE_VERIFY || '-7gZ7ANXYvwodRcPfO9kIyJafWGTgnMEoM7jxvi5dzE'}">` : '')
+    + (path === '/' && !preview ? `<meta name="google-site-verification" content="${env.GOOGLE_VERIFY || '-7gZ7ANXYvwodRcPfO9kIyJafWGTgnMEoM7jxvi5dzE'}"><meta name="msvalidate.01" content="9363BDA85BF154374ED34D0C46FDFCF1">` : '')
     + `<meta property="og:type" content="${type}"><meta property="og:site_name" content="FareSeekr"><meta property="og:title" content="${v.title}"><meta property="og:description" content="${v.desc}"><meta property="og:url" content="${url}"><meta name="twitter:card" content="summary">`
     + (ld.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': ld }).replace(/</g, '\\u003c')}</script>` : '');
   const html = fill(fill(tpl, { footer, ...v, head }), { base: preview ? '' : '/', phone, tel });
