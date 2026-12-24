@@ -38,7 +38,7 @@ Q: Can you leave the rental at the Kennedy Space Center?
 A: Yes, the visitor complex has paid parking. It is about an hour from Orlando.
 
 @@renting-a-car-in-miami|C|Miami|car rental miami airport
-T: Miami car rental guide: toll-by-plate, valet and the road to Key West
+T: Miami car rental guide: tolls, valet and the Key West drive
 D: How to pick up at Miami airport, avoid surprise toll fees and decide if you need a rental car in South Beach at all.
 Miami often has some of the lowest base rates in the country. The extras are where the money goes: tolls without booths, valet-only hotels and a deposit that can surprise debit card users.
 ## Pickup is by train, not bus
@@ -95,7 +95,7 @@ Q: Is it cheaper to rent away from the airport?
 A: Sometimes. Off-airport branches avoid airport fees, but hours are shorter.
 
 @@renting-a-car-in-san-diego|C|San Diego|car rental san diego airport
-T: San Diego car rental, from the airport to the border question
+T: San Diego car rental: airport, parking and the border
 D: Pick-up tips for San Diego airport, days that need a car and what to ask before you even think about driving a rental into Mexico.
 San Diego is one of the more pleasant American cities to drive in. The airport is close to everything, freeways are clear outside rush hour and most beaches have free parking if you arrive early.
 ## Picking up
@@ -138,7 +138,7 @@ Q: How long is the drive to Milwaukee?
 A: About 90 miles, or an hour and a half in light traffic.
 
 @@renting-a-car-in-nashville|C|Nashville|car rental nashville airport
-T: Renting a car in Nashville for whiskey, trails and small towns
+T: Renting a car in Nashville: when you need one, and why
 D: Do you need a rental car in Nashville? Not on Broadway. See the best day drives, parking advice and airport pickup notes.
 Downtown Nashville is a poor place to own a car for the weekend. Parking is dear, traffic crawls around Broadway and rides are plentiful. Leave town, though, and Middle Tennessee is made for driving.
 ## At the airport

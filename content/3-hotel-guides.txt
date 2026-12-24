@@ -18,7 +18,7 @@ Q: Can you refuse to pay it?
 A: Not if it was disclosed when you booked. If it was not shown, keep your confirmation, raise it with the hotel and report it to the FTC.
 
 @@hotel-total-price-rule|H||hotel total price including fees
-T: The hotel total price rule: what you should see before you book
+T: The hotel total price rule: what you should see first
 D: Since May 2025, US hotel prices must include mandatory fees up front. What the rule covers, what it leaves out and how to spot a problem.
 For years, a hotel room could be advertised at one price and sold at another. A federal rule changed that, and it gives you a useful test for any booking site, including ours.
 ## What must be included
@@ -38,7 +38,7 @@ Q: Does it apply to rental cars?
 A: No. It covers live-event tickets and short-term lodging. Read a car rental estimate line by line.
 
 @@hotel-prices-2027|H||hotel prices 2027
-T: Hotel prices in 2027: what forecasters expect and how to book around it
+T: Hotel prices in 2027: forecasts and how to book around them
 D: After a strong 2026, US hotel rates are forecast to rise more slowly in 2027. What that means for summer trips, city breaks and booking tactics.
 Hotels had a very good 2026. The World Cup, the country's 250th anniversary and steady demand pushed rates up. Forecasters expect 2027 to be calmer, which is good news if you know where to look.
 ## The numbers
@@ -105,7 +105,7 @@ Q: Does a credit card refund override the hotel's policy?
 A: No. A dispute is for a service you did not receive or a wrong charge, not a change of mind.
 
 @@hotel-cancellation-deadlines|H||hotel cancellation policy
-T: Hotel cancellation deadlines: the details that cost people money
+T: Hotel cancellation deadlines: the details that cost money
 D: Local time, 24 versus 72 hours, first-night penalties and no-shows. How to read a hotel cancellation policy and prove you canceled.
 Free cancellation is only free until a particular minute. Most disputes come down to three things: the time zone, the number of days and the missing confirmation.
 ## Whose clock?
@@ -193,7 +193,7 @@ Q: What happens if you are too young at check-in?
 A: The hotel can refuse the room and may still charge you. That is why the call beforehand is worth making.
 
 @@early-check-in-late-checkout|H||early check in late checkout hotel
-T: Early check-in and late checkout: how to ask and what it costs
+T: Early check-in and late checkout: how to ask, what it costs
 D: Red-eye arrival or evening flight? When hotels say yes to extra hours, what they charge and the wording that gets better results.
 Most hotels hand over rooms around 3 or 4 p.m. and want them back by 11 a.m. or noon. That gap is when housekeeping turns the building around. Your request has to fit into it.
 ## Early check-in
@@ -304,7 +304,7 @@ Q: Can you leave your car there?
 A: Many hotels sell stay-and-park packages. Read the terms and confirm that the shuttle is included.
 
 @@park-sleep-fly-hotels|H||park sleep fly hotels
-T: Park, sleep and fly: does the hotel package beat airport parking?
+T: Park, sleep and fly hotels: do they beat airport parking?
 D: One hotel night plus a week of parking can cost less than the airport garage. How to compare the deals and avoid the common traps.
 A park, sleep and fly package gives you a hotel room before your flight and leaves your car in the hotel lot while you are away. For a trip of a week or more, it can cost about the same as airport parking alone.
 ## Run the numbers
@@ -325,7 +325,7 @@ Q: Is the car insured in the hotel lot?
 A: Assume the hotel takes no responsibility. Your own comprehensive cover is what matters.
 
 @@family-hotel-rooms-guide|H||connecting hotel rooms for families
-T: Family hotel rooms: connecting, adjoining and suites compared
+T: Family hotel rooms: connecting, adjoining or a suite?
 D: Connecting rooms share a door. Adjoining rooms may not. How to book hotel space for five, get cribs right and stay within occupancy limits.
 Hotels use similar words for very different things. For families, the difference between connecting and adjoining is the difference between a relaxed week and a hallway full of pajamas.
 ## Learn the three words
@@ -349,7 +349,7 @@ Q: Do children stay free?
 A: Frequently with existing beds. Breakfast and extra beds may still be charged.
 
 @@accessible-hotel-rooms|H||accessible hotel rooms
-T: How to book an accessible hotel room that truly fits your needs
+T: How to book an accessible hotel room that fits your needs
 D: Accessible rooms differ widely. The measurements, shower types and questions to confirm so the room you booked is the one you get.
 An accessible room should be a simple booking. In practice, the word covers many different layouts, so the details have to be confirmed before you travel.
 ## Know the types
@@ -395,7 +395,7 @@ Q: Can you change your rate at check-in to include breakfast?
 A: Usually, and it is sometimes cheaper than paying each day.
 
 @@how-to-read-hotel-reviews|H||how to read hotel reviews
-T: How to read hotel reviews like someone who books for a living
+T: How to read hotel reviews and spot the useful ones
 D: Ignore the average score for a minute. Which reviews to read first, which words signal trouble and how to spot fake ones.
 A hotel with an 8.4 can be perfect for you, and one with a 9.1 can be a mistake. The score is an average of people who wanted different things. Read for facts, not feelings.
 ## Start with the recent middle
@@ -419,7 +419,7 @@ Q: What does an older hotel with a high score mean?
 A: Usually good service and upkeep. Check whether rooms were renovated and ask for one that was.
 
 @@hotel-star-ratings-explained|H||hotel star ratings
-T: Hotel star ratings: what the stars mean and who hands them out
+T: Hotel star ratings: what they mean and who awards them
 D: The United States has no official hotel star system. How two-, three-, four- and five-star hotels usually differ and why guest scores matter too.
 There is no government office in the United States that gives hotels their stars. Booking sites, guidebooks and inspection companies each use their own standards. That is why the same hotel can have three stars in one place and four in another.
 ## What you can usually expect
@@ -443,7 +443,7 @@ Q: Why does a hotel have no star rating?
 A: It may be new, very small or unrated by that site. Check guest scores and photos.
 
 @@hotel-vs-vacation-rental|H||hotel vs airbnb
-T: Hotel or vacation rental? Compare the total, not the nightly rate
+T: Hotel or vacation rental? How to compare the total cost
 D: Cleaning fees, minimum stays, kitchens and check-in problems. When a hotel wins, when a rental wins and how to compare them properly.
 For two nights in a city, a hotel usually wins. For a week with six people, a rental often does. Between those extremes, the answer is in the fees and in how you like to travel.
 ## Compare the same number
@@ -468,7 +468,7 @@ Q: Is a rental cheaper for two people?
 A: Often not, once the cleaning and service fees are added to a short stay.
 
 @@weekday-vs-weekend-hotel-rates|H||cheapest day to stay in a hotel
-T: Weekday or weekend? Which hotel nights are cheaper, and where
+T: Weekday or weekend? Which hotel nights are cheaper
 D: Las Vegas is cheaper midweek. Washington is often cheaper on Saturday. How to read a city's hotel price rhythm and shift your trip to match.
 Hotels have two kinds of customer: people who are working and people who are not. Work out which kind fills your city, then travel when they do not.
 ## Leisure cities: go midweek
@@ -490,7 +490,7 @@ Q: Do weekly stays include cheaper nights automatically?
 A: Not always. Compare seven single nights with the weekly rate.
 
 @@group-hotel-bookings|H||group hotel rates
-T: Booking hotel rooms for a group: blocks, deadlines and attrition
+T: Group hotel bookings: room blocks, deadlines and attrition
 D: Weddings, teams and reunions. How hotel room blocks work, which contract terms cost money and when separate bookings are simpler.
 Once you need about ten rooms, most hotels treat you as a group. You may get a lower rate and one contact person. You may also get a contract with penalties, so read it slowly.
 ## Two kinds of block
@@ -516,7 +516,7 @@ Q: How early should you ask?
 A: Six to twelve months ahead for a wedding or tournament, and earlier in peak season.
 
 @@business-travel-hotels|H||business travel hotels
-T: Choosing a hotel for a work trip: ten minutes that save an hour
+T: Choosing a hotel for a work trip: a ten-minute checklist
 D: Desk, Wi-Fi, receipts and the walk to the meeting. A practical checklist for business travelers and the people who book for them.
 The best business hotel is the one you hardly notice. You sleep, the call works, the receipt arrives and you are on time.
 ## Start from the meeting
@@ -540,7 +540,7 @@ Q: Can you mix business and leisure?
 A: Yes. Ask the hotel to extend the same rate for the weekend and split the bill in two.
 
 @@hotel-bed-types-and-suites|H||hotel room types explained
-T: Hotel room types in plain English: queen, double, studio, suite
+T: Hotel room types explained: queen, double, studio, suite
 D: Is a double one bed or two? Is a junior suite a suite? What US hotel room names mean and how to get the beds you need.
 Two adults and two teenagers arrive to find one double bed and a chair that unfolds. It happens because room names are looser than they look. Here is what they usually mean in the United States.
 ## Beds
@@ -590,7 +590,7 @@ Q: Will you get compensation?
 A: Often points or a later discount. Ask politely, in writing.
 
 @@avoid-hotel-booking-scams|H||hotel booking scams
-T: Hotel booking scams: the warning signs and the safe way to check
+T: Hotel booking scams: warning signs and how to check
 D: Fake confirmation messages, copied websites and wrong phone numbers. How to verify a hotel booking or agent before you share card details.
 Travel scams work because travelers are in a hurry. The message says your reservation will be canceled in an hour. The number at the top of a search looks official. Slow down for two minutes.
 ## Four common tricks
@@ -617,7 +617,7 @@ Q: How do you confirm a booking is real?
 A: Call the hotel directly with your name and dates. Allow a little time after booking for it to appear.
 
 @@book-hotel-by-phone|H||book hotel by phone
-T: Booking a hotel by phone: what to ask and what to get in writing
+T: Booking a hotel by phone: what to ask and get in writing
 D: Talking to a person helps with groups, accessible rooms and odd requests. A script for booking a hotel by phone without surprises.
 Some trips do not fit a search box. You need two rooms side by side, a cot, a shower without a step and a 1 a.m. arrival. A phone call can sort that out in five minutes, if you ask the right questions.
 ## Have this ready
@@ -665,7 +665,7 @@ Q: Who do you call if there is a problem?
 A: For the room, the front desk. For payment, dates or cancellation, whoever took the booking.
 
 @@hotels-during-big-events|H||hotels near event sold out
-T: Hotels for big events: how to find a room when the city is full
+T: Hotels for big events: finding a room when the city is full
 D: Concert, playoff game, graduation or convention? How to book an event weekend hotel, dodge minimum stays and handle a sold-out city.
 When a stadium tour announces its dates, hotel prices change the same morning. You cannot beat that by waiting. You can beat it by looking in different places.
 ## Move fast, stay flexible
@@ -687,7 +687,7 @@ Q: Are packages with tickets good value?
 A: Price each part separately before you decide.
 
 @@all-inclusive-resorts-usa|H||all inclusive resorts usa
-T: All-inclusive resorts in the USA: what you will and will not find
+T: All-inclusive resorts in the USA: what you will find
 D: True all-inclusives are rare in the United States. Where similar holidays exist, what is usually excluded and how to compare the value.
 If you picture unlimited drinks by a Caribbean pool, you will not find many matches on the U.S. mainland. What the country does have is ranches, lake resorts, ski packages and cruises that cover most of a holiday in one price.
 ## What to look for instead

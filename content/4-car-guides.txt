@@ -70,7 +70,7 @@ Q: Does the fee end at 25 exactly?
 A: Usually on your 25th birthday. If it falls during the rental, ask how it will be charged.
 
 @@rent-a-car-with-a-debit-card|C||rent a car with a debit card
-T: Renting a car with a debit card: deposits, checks and airport rules
+T: Renting a car with a debit card: deposits and checks
 D: It is possible, but expect a bigger hold, a possible credit check and proof of a return flight. What to prepare before you reach the counter.
 Many rental counters accept debit cards. Fewer accept them in the way you hope. The rules can differ between two branches of the same company.
 ## What you may be asked for
@@ -93,7 +93,7 @@ Q: Does a debit card include rental insurance?
 A: Rarely. Check your own auto policy.
 
 @@rental-car-insurance-explained|C||do i need rental car insurance
-T: Rental car insurance: what the counter sells and what you already have
+T: Rental car insurance explained: what you already have
 D: CDW, liability, personal accident and effects cover in plain English. Three calls to make before you travel so you can say yes or no with confidence.
 The counter agent has ninety seconds and four products. You have a line behind you. That is a bad moment to learn how insurance works, so do it at home.
 ## The four products
@@ -184,7 +184,7 @@ Q: What about electric cars?
 A: The company sets a minimum charge level for return. Ask what it is and what the fee is.
 
 @@one-way-car-rental|C||one way car rental
-T: One-way car rentals: why they cost more and how to find a fair one
+T: One-way car rentals: why they cost more, how to pay less
 D: Drop fees, state lines and seasonal repositioning deals. How to price a one-way rental and choose cities that keep the cost down.
 When you leave a car in another city, somebody has to bring it back or sell it from there. That cost is the drop fee. Sometimes it is hidden in a higher daily rate instead.
 ## What affects the price
@@ -211,7 +211,7 @@ Q: Are one-way rentals within Florida or California free?
 A: Often there is no drop fee between major airports, but it is never guaranteed.
 
 @@airport-vs-off-airport-car-rental|C||off airport car rental
-T: Airport or off-airport car rental: which is cheaper after fees?
+T: Airport or off-airport car rental: which is cheaper?
 D: Off-airport branches skip some fees but close early. How to compare the true cost, including the ride, the wait and the return.
 The price at the airport includes more than the car. Cities use rental counters to help pay for stadiums, terminals and roads. A branch three miles away may avoid much of that.
 ## What you save
@@ -234,7 +234,7 @@ Q: Are the cars the same?
 A: Broadly. Airports have more of them, so a specific class is more likely to be available.
 
 @@additional-driver-rental-car|C||additional driver rental car
-T: Adding a second driver to a rental car: cost, rules and free ways
+T: Adding a second driver to a rental car: cost and rules
 D: An unlisted driver can cancel your cover. Who counts as an additional driver, which companies and states waive the fee and how to add one.
 On a long drive, a second driver is a safety feature. An unlisted second driver is a risk you do not want to take.
 ## Why it has to be on the contract
@@ -350,7 +350,7 @@ Q: Can you tow with a rental?
 A: Almost never. Look for a truck rental company that offers it.
 
 @@minivan-rental-guide|C||minivan rental
-T: Minivan rental: the least glamorous, most useful car on the lot
+T: Minivan rental guide: who needs one and what to check
 D: Why minivans beat large SUVs for families and groups, how many bags fit and how to secure one in school holidays.
 Nobody dreams about a minivan. Then the sliding door opens in a tight parking space, the bags go in without an argument and six people have legroom. By day two, everyone is a convert.
 ## Why it beats a big SUV
@@ -373,7 +373,7 @@ Q: Can a 21-year-old rent one?
 A: At some companies, with a young driver fee.
 
 @@monthly-car-rental|C||monthly car rental
-T: Monthly car rental: how long rentals are priced and who they suit
+T: Monthly car rental: how it is priced and who it suits
 D: Relocating, repairing your car or working away? How monthly rentals compare with weekly rates, subscriptions and buying, plus terms to check.
 A month without a car of your own is longer than it sounds. Long rentals exist for exactly this gap, and the daily price drops as the days add up.
 ## How it works
@@ -419,7 +419,7 @@ Q: Is prepaying worth it?
 A: It can lower the rate. Check the cancellation fee first.
 
 @@unlimited-mileage-car-rental|C||unlimited mileage car rental
-T: Unlimited mileage car rental: check these limits before a road trip
+T: Unlimited mileage car rental: the limits to check first
 D: Unlimited does not always mean everywhere. State restrictions, vehicle exclusions and local renter rules that can turn miles into charges.
 Most cars from the big companies at U.S. airports come with unlimited miles. The exceptions are the ones that produce a $300 surprise.
 ## Where limits appear
@@ -516,7 +516,7 @@ Q: Is all-wheel drive enough?
 A: It helps you to start moving. It does not help you to stop.
 
 @@documents-to-rent-a-car|C||what do you need to rent a car
-T: What you need to rent a car in the USA, including foreign visitors
+T: What you need to rent a car in the USA
 D: License, card, age and proof of booking. A short checklist for US drivers and international visitors, with notes on permits and digital licenses.
 People are turned away at rental counters every day over something they could have fixed at home. Check these before you pack.
 ## Everyone needs
@@ -566,7 +566,7 @@ Q: Is a bigger car always an upgrade?
 A: Not in Manhattan.
 
 @@rental-counter-upsells|C||rental car counter tips
-T: At the rental counter: which extras to accept and which to decline
+T: Rental counter extras: which to accept, which to decline
 D: Upgrades, fuel, GPS, toll plans and insurance. A calm script for the rental counter, prepared before you travel.
 The person at the counter may be paid partly on what they sell. They are usually pleasant and often helpful, but your reservation is already complete. Anything new is a choice.
 ## Decide these at home
@@ -690,7 +690,7 @@ Q: What if the host cancels?
 A: You get a refund and perhaps help finding another car. In a busy week, have a backup.
 
 @@rental-car-cleaning-fees|C||rental car cleaning fee
-T: Rental car cleaning fees: smoke, sand, pets and spilled juice
+T: Rental car cleaning fees: smoke, sand, pets and spills
 D: What counts as normal use and what brings a charge. A ten-minute clean before you return a rental car, and how to challenge an unfair fee.
 A little dust is part of the job. A beach in the footwell, dog hair in the seats or the smell of smoke is not, and the charge can be larger than a day's rental.
 ## What usually costs money

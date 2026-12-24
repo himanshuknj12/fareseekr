@@ -108,7 +108,7 @@ Q: Where should you stay for Disneyland?
 A: In Anaheim. It is a separate city about an hour away in typical traffic.
 
 @@where-to-stay-in-san-diego|H|San Diego|where to stay in san diego
-T: Where to stay in San Diego for beaches, Balboa Park and tacos
+T: Where to stay in San Diego: beaches, Balboa Park or Old Town
 D: Gaslamp, Little Italy, Mission Bay, La Jolla or Coronado? How San Diego's hotel areas differ in price, parking and walkability, and who each one suits.
 San Diego is easier than Los Angeles. The airport is minutes from Downtown, and most areas are within half an hour of each other. Your choice is mostly about what you want to see when you walk outside.
 ## Gaslamp Quarter: nights out and Padres games
@@ -131,7 +131,7 @@ Q: Which area is cheapest?
 A: Usually Mission Valley. Compare it after adding parking.
 
 @@where-to-stay-in-chicago|H|Chicago|where to stay in chicago
-T: Where to stay in Chicago: the Loop, River North or a neighborhood
+T: Where to stay in Chicago: Loop, River North or beyond
 D: How to choose a Chicago hotel by train line, season and noise. Compare the Loop, River North, Streeterville, West Loop and the O'Hare area.
 Chicago hotel prices swing more than most. The same room can cost several times as much in a July festival weekend as in February. Set your dates first, then your area.
 ## The Loop: transit and architecture
@@ -296,7 +296,7 @@ Q: Which month is warmest?
 A: September, usually followed by October.
 
 @@where-to-stay-in-seattle|H|Seattle|where to stay in seattle
-T: Where to stay in Seattle for the market, the ferries or a cruise
+T: Where to stay in Seattle: market, ferries or cruise port
 D: Downtown, Belltown, South Lake Union, Capitol Hill or Sea-Tac: how to pick a Seattle hotel by hills, light rail and cruise terminal.
 Seattle's summer is short, sunny and expensive. From June to September, cruise passengers and festivals fill hotels, so book that season early and treat winter as the bargain.
 ## Downtown and Pike Place: first visits
@@ -340,7 +340,7 @@ Q: When is Boston cheapest?
 A: January and February. Pack for real cold and enjoy the museums.
 
 @@where-to-stay-in-washington-dc|H|Washington|where to stay in washington dc
-T: Where to stay in Washington, DC for the museums and monuments
+T: Where to stay in Washington, DC for museums and monuments
 D: Penn Quarter, Dupont Circle, Capitol Hill, Navy Yard or Arlington. Find a DC hotel near the Metro and learn why weekends are often cheaper.
 Washington runs on business travel, which gives visitors an advantage. Hotels often charge less from Friday to Sunday, and the Smithsonian museums are free every day they open.
 ## Penn Quarter and Chinatown: closest to the Mall
@@ -363,7 +363,7 @@ Q: Which airport is best?
 A: Reagan National is closest. Dulles is on the Silver Line. BWI is linked by train.
 
 @@where-to-stay-in-new-orleans|H|New Orleans|where to stay in new orleans
-T: Where to stay in New Orleans: French Quarter and five alternatives
+T: Where to stay in New Orleans: six areas compared
 D: How loud is Bourbon Street, really? Compare the French Quarter, Garden District, Marigny, Warehouse District and more before booking a New Orleans hotel.
 Ask five locals where to stay in New Orleans and you will get five answers. They will agree on one thing: do not book on Bourbon Street and expect to sleep.
 ## French Quarter: the postcard
@@ -433,7 +433,7 @@ Q: When is the weather best?
 A: March to early May, and October to November.
 
 @@where-to-stay-in-charleston|H|Charleston|where to stay in charleston sc
-T: Where to stay in Charleston, SC: peninsula, beaches or across the bridge
+T: Where to stay in Charleston, SC: peninsula or beaches
 D: The historic peninsula is lovely and pricey. See when Mount Pleasant, North Charleston or the beaches make a better Charleston base.
 Charleston's historic peninsula is one of the most walkable places in the South, and its hotels are priced to match. Decide how many evenings you want to spend there on foot. If the answer is most of them, pay for it.
 ## Historic District: south of Calhoun
@@ -481,7 +481,7 @@ Q: Is parking free?
 A: Rarely in the historic district. Ask the hotel for its nightly charge.
 
 @@where-to-stay-in-key-west|H|Key West|where to stay in key west
-T: Where to stay in Key West: Old Town, New Town or a nearby key
+T: Where to stay in Key West: Old Town, New Town or nearby
 D: Old Town costs more and saves you the car. New Town costs less and needs one. How to pick a Key West hotel and time your trip around peak season.
 Key West is only about four miles long, but the two halves feel different. Old Town is for walking. New Town is for parking.
 ## Old Town: walk to everything
@@ -504,7 +504,7 @@ Q: Are the beaches good?
 A: They are small. For the best sand, stop at Bahia Honda State Park on the way.
 
 @@where-to-stay-in-philadelphia|H|Philadelphia|where to stay in philadelphia
-T: Where to stay in Philadelphia for history, food and fair prices
+T: Where to stay in Philadelphia for history and food
 D: Old City, Center City, University City or South Philly's stadiums. A clear guide to Philadelphia hotel areas and when rates drop.
 Philadelphia is one of the better-value big cities in the Northeast. The center is flat and walkable, and trains reach New York and Washington in a couple of hours.
 ## Old City: next to Independence Hall
@@ -528,7 +528,7 @@ Q: Do you need a car?
 A: No. Rent one for Lancaster County, Valley Forge or the Jersey Shore.
 
 @@where-to-stay-in-salt-lake-city|H|Salt Lake City|where to stay in salt lake city
-T: Where to stay in Salt Lake City for skiing without resort prices
+T: Where to stay in Salt Lake City for skiing on a budget
 D: Stay Downtown, in Sugar House, Cottonwood Heights or Park City. How to match a Salt Lake City hotel to your ski canyon and your budget.
 Few cities put a major airport this close to this much snow. Several ski areas are within an hour of Downtown, so you can ski all day and sleep at city prices.
 ## Downtown: rail and restaurants
